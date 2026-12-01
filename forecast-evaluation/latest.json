@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-11-29T10:39:41.240Z",
+  "evaluatedAt": "2026-12-01T02:30:01.085Z",
   "lastCapturedAt": "2026-11-29T10:39:40.889Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1725,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1058,
+  "settled": 1076,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3065,16 +3065,6 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ITA_1_serie-a_2026-11-29_udinese_fiorentina\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-11-29_udinese_fiorentina",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_1_premier-league_2026-11-29_everton_liverpool\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_1_premier-league_2026-11-29_everton_liverpool",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_2_championship_2026-11-29_swansea_city_cardiff_city\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_2_championship_2026-11-29_swansea_city_cardiff_city",
       "reason": "Identificativo calendario assente"
@@ -3110,48 +3100,13 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_NED_1_eredivisie_2026-11-29_feyenoord_ajax\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_NED_1_eredivisie_2026-11-29_feyenoord_ajax",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_NED_1_eredivisie_2026-11-29_fortuna_sittard_sc_heerenveen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_NED_1_eredivisie_2026-11-29_fortuna_sittard_sc_heerenveen",
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ITA_1_serie-a_2026-11-29_sassuolo_napoli\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-11-29_sassuolo_napoli",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_FRA_1_ligue-1_2026-11-29_aj_auxerre_olympique_de_marseille\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_FRA_1_ligue-1_2026-11-29_aj_auxerre_olympique_de_marseille",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-11-29_modena_padova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-11-29_modena_padova",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-11-29_sudtirol_mantova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-11-29_sudtirol_mantova",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_1_premier-league_2026-11-29_brighton_newcastle\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_1_premier-league_2026-11-29_brighton_newcastle",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_1_premier-league_2026-11-29_crystal_palace_hull\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_1_premier-league_2026-11-29_crystal_palace_hull",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_1_premier-league_2026-11-29_fulham_bournemouth\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_1_premier-league_2026-11-29_fulham_bournemouth",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3175,18 +3130,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_GRE_1_super-league_2026-11-29_atromitos_panathinaikos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_GRE_1_super-league_2026-11-29_atromitos_panathinaikos",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_GER_3_3-liga_2026-11-29_sv_wehen_wiesbaden_sv_meppen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_GER_3_3-liga_2026-11-29_sv_wehen_wiesbaden_sv_meppen",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_GRE_1_super-league_2026-11-29_ofi_crete_levadiakos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_GRE_1_super-league_2026-11-29_ofi_crete_levadiakos",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3200,18 +3145,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_TUR_1_super-lig_2026-11-29_fenerbahce_erzurumspor\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_TUR_1_super-lig_2026-11-29_fenerbahce_erzurumspor",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_FRA_1_ligue-1_2026-11-29_toulouse_fc_stade_rennais_fc\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_FRA_1_ligue-1_2026-11-29_toulouse_fc_stade_rennais_fc",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-11-29_sampdoria_cremonese\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-11-29_sampdoria_cremonese",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3225,11 +3160,6 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ITA_1_serie-a_2026-11-29_roma_monza\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-11-29_roma_monza",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_GRE_1_super-league_2026-11-29_aris_olympiacos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_GRE_1_super-league_2026-11-29_aris_olympiacos",
       "reason": "Identificativo calendario assente"
@@ -3237,11 +3167,6 @@
     {
       "key": "[\"open_BEL_1_pro-league_2026-11-29_standard_liege_club_brugge\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_BEL_1_pro-league_2026-11-29_standard_liege_club_brugge",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_POR_1_primeira-liga_2026-11-29_gil_vicente_fc_estoril_praia\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_POR_1_primeira-liga_2026-11-29_gil_vicente_fc_estoril_praia",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3260,11 +3185,6 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ITA_2_serie-b_2026-11-29_arezzo_pisa\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-11-29_arezzo_pisa",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_NED_1_eredivisie_2026-11-29_n_e_c_nijmegen_fc_twente\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_NED_1_eredivisie_2026-11-29_n_e_c_nijmegen_fc_twente",
       "reason": "Identificativo calendario assente"
@@ -3272,11 +3192,6 @@
     {
       "key": "[\"open_GRE_1_super-league_2026-11-29_aek_athens_paok\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_GRE_1_super-league_2026-11-29_aek_athens_paok",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-11-29_como_juventus\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-11-29_como_juventus",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3337,11 +3252,6 @@
     {
       "key": "[\"open_ESP_2_segunda-division_2026-11-29_real_valladolid_real_sociedad_ii\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ESP_2_segunda-division_2026-11-29_real_valladolid_real_sociedad_ii",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_POR_1_primeira-liga_2026-11-29_fc_porto_sporting_lisbon\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_POR_1_primeira-liga_2026-11-29_fc_porto_sporting_lisbon",
       "reason": "Identificativo calendario assente"
     }
   ],
@@ -37434,6 +37344,294 @@
       "score": {
         "home": 2,
         "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-11-29_udinese_fiorentina\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-11-29_udinese_fiorentina",
+      "resultId": "zHvCvoeD",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T11:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_1_premier-league_2026-11-29_everton_liverpool\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_1_premier-league_2026-11-29_everton_liverpool",
+      "resultId": "U5EV20Ls",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Everton",
+      "away": "Liverpool",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T12:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_NED_1_eredivisie_2026-11-29_feyenoord_ajax\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_NED_1_eredivisie_2026-11-29_feyenoord_ajax",
+      "resultId": "UXr9QUnJ",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Feyenoord",
+      "away": "Ajax",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T13:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-11-29_sassuolo_napoli\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-11-29_sassuolo_napoli",
+      "resultId": "zqJdrTel",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T14:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-11-29_modena_padova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-11-29_modena_padova",
+      "resultId": "OSLY9BDl",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Modena",
+      "away": "Padova",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T14:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-11-29_sudtirol_mantova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-11-29_sudtirol_mantova",
+      "resultId": "dtKt8kr1",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Sudtirol",
+      "away": "Mantova",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T14:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_1_premier-league_2026-11-29_brighton_newcastle\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_1_premier-league_2026-11-29_brighton_newcastle",
+      "resultId": "6TzEpJ5D",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T14:05:00Z",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_1_premier-league_2026-11-29_crystal_palace_hull\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_1_premier-league_2026-11-29_crystal_palace_hull",
+      "resultId": "YZSa8McK",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Crystal Palace",
+      "away": "Hull",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T14:05:00Z",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_1_premier-league_2026-11-29_fulham_bournemouth\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_1_premier-league_2026-11-29_fulham_bournemouth",
+      "resultId": "xWHw1vjf",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T14:05:00Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_GRE_1_super-league_2026-11-29_atromitos_panathinaikos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_GRE_1_super-league_2026-11-29_atromitos_panathinaikos",
+      "resultId": "pvKsRxsT",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Atromitos",
+      "away": "Panathinaikos",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T15:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_GRE_1_super-league_2026-11-29_ofi_crete_levadiakos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_GRE_1_super-league_2026-11-29_ofi_crete_levadiakos",
+      "resultId": "ED07sbR9",
+      "matchMethod": "unique-team-kickoff",
+      "home": "OFI Crete",
+      "away": "Levadiakos",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T15:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_TUR_1_super-lig_2026-11-29_fenerbahce_erzurumspor\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_TUR_1_super-lig_2026-11-29_fenerbahce_erzurumspor",
+      "resultId": "E1d2CJDF",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Fenerbahçe",
+      "away": "Erzurumspor",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T16:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-11-29_sampdoria_cremonese\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-11-29_sampdoria_cremonese",
+      "resultId": "8r6SgaNj",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Sampdoria",
+      "away": "Cremonese",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T16:15:00Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-11-29_roma_monza\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-11-29_roma_monza",
+      "resultId": "4ddP0yCF",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Roma",
+      "away": "Monza",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T17:00:00Z",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_POR_1_primeira-liga_2026-11-29_gil_vicente_fc_estoril_praia\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_POR_1_primeira-liga_2026-11-29_gil_vicente_fc_estoril_praia",
+      "resultId": "tbeuicug",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Gil Vicente FC",
+      "away": "Estoril Praia",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T18:00:00Z",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-11-29_arezzo_pisa\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-11-29_arezzo_pisa",
+      "resultId": "tn1MFtpA",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Arezzo",
+      "away": "Pisa",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T18:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-11-29_como_juventus\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-11-29_como_juventus",
+      "resultId": "nwHinxcM",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Como",
+      "away": "Juventus",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T19:45:00Z",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_POR_1_primeira-liga_2026-11-29_fc_porto_sporting_lisbon\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_POR_1_primeira-liga_2026-11-29_fc_porto_sporting_lisbon",
+      "resultId": "U103og9U",
+      "matchMethod": "unique-team-kickoff",
+      "home": "FC Porto",
+      "away": "Sporting CP",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-11-29T10:39:40.889Z",
+      "kickoffAt": "2026-11-29T20:30:00Z",
+      "score": {
+        "home": 2,
+        "away": 0
       },
       "markets": {}
     }
