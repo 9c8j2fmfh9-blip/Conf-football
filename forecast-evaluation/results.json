@@ -204704,6 +204704,21 @@
       "home": "Zanaco",
       "away": "Nchanga Rangers",
       "status": "FT"
+    },
+    {
+      "league": "Ligue 1",
+      "country": "Ciad",
+      "competitionId": "j7lesOWF",
+      "sourcePath": "/calcio/ciad/ligue-1/",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "id": "U9WYeixI",
+      "date": "2026-11-28T18:00:00.000Z",
+      "home": "Aiglons",
+      "away": "UDM FC",
+      "status": "FT"
     }
   ]
 }
