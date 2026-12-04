@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-02T17:34:04.735Z",
+  "evaluatedAt": "2026-12-04T10:20:16.077Z",
   "lastCapturedAt": "2026-12-02T17:34:04.540Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1752,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1076,
+  "settled": 1081,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3255,33 +3255,13 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_SCO_1_premiership_2026-12-02_dundee_celtic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-02_dundee_celtic",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_1_premiership_2026-12-02_falkirk_motherwell\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-02_falkirk_motherwell",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_SCO_1_premiership_2026-12-02_heart_of_midlothian_aberdeen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_SCO_1_premiership_2026-12-02_heart_of_midlothian_aberdeen",
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_SCO_1_premiership_2026-12-02_kilmarnock_hibernian\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-02_kilmarnock_hibernian",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_SCO_1_premiership_2026-12-02_rangers_dundee_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_SCO_1_premiership_2026-12-02_rangers_dundee_united",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_1_premiership_2026-12-02_st_johnstone_st_mirren\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-02_st_johnstone_st_mirren",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3332,11 +3312,6 @@
     {
       "key": "[\"open_ENG_1_premier-league_2026-12-02_spurs_fulham\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_1_premier-league_2026-12-02_spurs_fulham",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_CUP_coppa-italia_2026-12-02_como_cremonese\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_CUP_coppa-italia_2026-12-02_como_cremonese",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -37767,6 +37742,86 @@
       "score": {
         "home": 2,
         "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-02_dundee_celtic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-02_dundee_celtic",
+      "resultId": "jkUwTx7e",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Dundee",
+      "away": "Celtic",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-02T17:34:04.540Z",
+      "kickoffAt": "2026-12-02T19:45:00Z",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-02_falkirk_motherwell\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-02_falkirk_motherwell",
+      "resultId": "OGsoRGy8",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-02T17:34:04.540Z",
+      "kickoffAt": "2026-12-02T19:45:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-02_kilmarnock_hibernian\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-02_kilmarnock_hibernian",
+      "resultId": "Oxq2GKvm",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-02T17:34:04.540Z",
+      "kickoffAt": "2026-12-02T19:45:00Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-02_st_johnstone_st_mirren\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-02_st_johnstone_st_mirren",
+      "resultId": "x0kICxvC",
+      "matchMethod": "unique-team-kickoff",
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-02T17:34:04.540Z",
+      "kickoffAt": "2026-12-02T19:45:00Z",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_CUP_coppa-italia_2026-12-02_como_cremonese\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_CUP_coppa-italia_2026-12-02_como_cremonese",
+      "resultId": "rRXxPyAT",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Como",
+      "away": "Cremonese",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-02T17:34:04.540Z",
+      "kickoffAt": "2026-12-02T20:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 2
       },
       "markets": {}
     }
