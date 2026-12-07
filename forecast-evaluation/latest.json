@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-06T12:09:20.636Z",
-  "lastCapturedAt": "2026-12-02T17:34:04.540Z",
+  "evaluatedAt": "2026-12-07T02:40:17.773Z",
+  "lastCapturedAt": "2026-12-07T02:40:17.503Z",
   "validated": false,
   "productionBettingApproved": false,
-  "recorded": 1752,
+  "recorded": 1759,
   "estimated": 346,
   "evaluatedForecasts": 326,
   "settled": 1081,
@@ -3362,6 +3362,41 @@
     {
       "key": "[\"open_BRA_1_serie-a_2026-12-02_vasco_da_gama_vitoria\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_BRA_1_serie-a_2026-12-02_vasco_da_gama_vitoria",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_TUR_1_super-lig_2026-12-07_kasimpasa_goztepe\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_TUR_1_super-lig_2026-12-07_kasimpasa_goztepe",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_GRE_1_super-league_2026-12-07_panetolikos_atromitos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_GRE_1_super-league_2026-12-07_panetolikos_atromitos",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-07_venezia_sassuolo\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-07_venezia_sassuolo",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_NED_2_eerste-divisie_2026-12-07_jong_psv_de_graafschap\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_NED_2_eerste-divisie_2026-12-07_jong_psv_de_graafschap",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-07_fiorentina_cagliari\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-07_fiorentina_cagliari",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_FRA_2_ligue-2_2026-12-07_rodez_aveyron_football_stade_de_reims\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_FRA_2_ligue-2_2026-12-07_rodez_aveyron_football_stade_de_reims",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-07_hibernian_rangers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-07_hibernian_rangers",
       "reason": "Identificativo calendario assente"
     }
   ],
