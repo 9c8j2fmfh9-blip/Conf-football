@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-07T02:40:17.773Z",
-  "lastCapturedAt": "2026-12-07T02:40:17.503Z",
+  "evaluatedAt": "2026-12-07T13:45:39.815Z",
+  "lastCapturedAt": "2026-12-07T13:45:39.492Z",
   "validated": false,
   "productionBettingApproved": false,
-  "recorded": 1759,
+  "recorded": 1760,
   "estimated": 346,
   "evaluatedForecasts": 326,
   "settled": 1081,
@@ -3397,6 +3397,11 @@
     {
       "key": "[\"open_SCO_1_premiership_2026-12-07_hibernian_rangers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_SCO_1_premiership_2026-12-07_hibernian_rangers",
+      "reason": "Identificativo calendario assente"
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-12-08_benevento_padova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-12-08_benevento_padova",
       "reason": "Identificativo calendario assente"
     }
   ],
