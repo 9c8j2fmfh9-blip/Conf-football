@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-07T13:45:39.815Z",
+  "evaluatedAt": "2026-12-08T03:38:11.535Z",
   "lastCapturedAt": "2026-12-07T13:45:39.492Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1760,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1081,
+  "settled": 1087,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3365,38 +3365,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_TUR_1_super-lig_2026-12-07_kasimpasa_goztepe\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_TUR_1_super-lig_2026-12-07_kasimpasa_goztepe",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_GRE_1_super-league_2026-12-07_panetolikos_atromitos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_GRE_1_super-league_2026-12-07_panetolikos_atromitos",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-07_venezia_sassuolo\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-07_venezia_sassuolo",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_NED_2_eerste-divisie_2026-12-07_jong_psv_de_graafschap\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_NED_2_eerste-divisie_2026-12-07_jong_psv_de_graafschap",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-07_fiorentina_cagliari\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-07_fiorentina_cagliari",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_FRA_2_ligue-2_2026-12-07_rodez_aveyron_football_stade_de_reims\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_FRA_2_ligue-2_2026-12-07_rodez_aveyron_football_stade_de_reims",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_1_premiership_2026-12-07_hibernian_rangers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-07_hibernian_rangers",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -37861,6 +37831,102 @@
       "kickoffAt": "2026-12-02T20:00:00Z",
       "score": {
         "home": 0,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_TUR_1_super-lig_2026-12-07_kasimpasa_goztepe\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_TUR_1_super-lig_2026-12-07_kasimpasa_goztepe",
+      "resultId": "6yDyEWlK",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Kasimpasa",
+      "away": "Göztepe",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T02:40:17.503Z",
+      "kickoffAt": "2026-12-07T17:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_GRE_1_super-league_2026-12-07_panetolikos_atromitos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_GRE_1_super-league_2026-12-07_panetolikos_atromitos",
+      "resultId": "I99SZ6P0",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Panetolikos",
+      "away": "Atromitos",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T02:40:17.503Z",
+      "kickoffAt": "2026-12-07T17:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-07_venezia_sassuolo\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-07_venezia_sassuolo",
+      "resultId": "YkqkMrvg",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T02:40:17.503Z",
+      "kickoffAt": "2026-12-07T17:30:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_NED_2_eerste-divisie_2026-12-07_jong_psv_de_graafschap\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_NED_2_eerste-divisie_2026-12-07_jong_psv_de_graafschap",
+      "resultId": "INlXWIZP",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Jong PSV",
+      "away": "De Graafschap",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T02:40:17.503Z",
+      "kickoffAt": "2026-12-07T19:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-07_fiorentina_cagliari\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-07_fiorentina_cagliari",
+      "resultId": "vXJqgpA6",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T02:40:17.503Z",
+      "kickoffAt": "2026-12-07T19:45:00Z",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-07_hibernian_rangers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-07_hibernian_rangers",
+      "resultId": "tGUkRyg5",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T02:40:17.503Z",
+      "kickoffAt": "2026-12-07T20:00:00Z",
+      "score": {
+        "home": 1,
         "away": 2
       },
       "markets": {}

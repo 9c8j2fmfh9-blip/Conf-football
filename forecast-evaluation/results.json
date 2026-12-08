@@ -204719,6 +204719,2346 @@
       "home": "Aiglons",
       "away": "UDM FC",
       "status": "FT"
+    },
+    {
+      "league": "Abissnet Superiore",
+      "country": "Albania",
+      "competitionId": "nwPDBpVc",
+      "sourcePath": "/calcio/albania/abissnet-superiore/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "A3Mffljf",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "Vora",
+      "away": "AF Elbasani",
+      "status": "FT"
+    },
+    {
+      "league": "Abissnet Superiore",
+      "country": "Albania",
+      "competitionId": "nwPDBpVc",
+      "sourcePath": "/calcio/albania/abissnet-superiore/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "ITP2hSK6",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "Skenderbeu",
+      "away": "Teuta",
+      "status": "FT"
+    },
+    {
+      "league": "Abissnet Superiore",
+      "country": "Albania",
+      "competitionId": "nwPDBpVc",
+      "sourcePath": "/calcio/albania/abissnet-superiore/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "xjOndALs",
+      "date": "2026-12-07T17:30:00.000Z",
+      "home": "Dinamo City",
+      "away": "Vllaznia",
+      "status": "FT"
+    },
+    {
+      "league": "Kategoria e Parë",
+      "country": "Albania",
+      "competitionId": "OQQL95Wn",
+      "sourcePath": "/calcio/albania/kategoria-e-pare/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "YPRHpiiA",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "Beselidhja Lezha",
+      "away": "Bylis",
+      "status": "FT"
+    },
+    {
+      "league": "ABFA Premier League",
+      "country": "Antigua & Barbuda",
+      "competitionId": "jNIGMExd",
+      "sourcePath": "/calcio/antigua-barbuda/abfa-premier-league/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "Y9aV2086",
+      "date": "2026-12-06T21:00:00.000Z",
+      "home": "Garden Stars",
+      "away": "Freemansville",
+      "status": "FT"
+    },
+    {
+      "league": "ABFA Premier League",
+      "country": "Antigua & Barbuda",
+      "competitionId": "jNIGMExd",
+      "sourcePath": "/calcio/antigua-barbuda/abfa-premier-league/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "tz3w1vwJ",
+      "date": "2026-12-06T23:00:00.000Z",
+      "home": "Old Road",
+      "away": "Aston Villa",
+      "status": "FT"
+    },
+    {
+      "league": "Saudi Professional League",
+      "country": "Arabia Saudita",
+      "competitionId": "tUxUbLR2",
+      "sourcePath": "/calcio/arabia-saudita/premier-league/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "QDaBV7XP",
+      "date": "2026-12-07T13:40:00.000Z",
+      "home": "Abha",
+      "away": "Al Kholood",
+      "status": "FT"
+    },
+    {
+      "league": "Division 1",
+      "country": "Arabia Saudita",
+      "competitionId": "8fhFSggG",
+      "sourcePath": "/calcio/arabia-saudita/division-1/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "IXXew4qe",
+      "date": "2026-12-07T12:15:00.000Z",
+      "home": "Al Zulfi",
+      "away": "Damac",
+      "status": "FT"
+    },
+    {
+      "league": "Division 1",
+      "country": "Arabia Saudita",
+      "competitionId": "8fhFSggG",
+      "sourcePath": "/calcio/arabia-saudita/division-1/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "I5wkao6E",
+      "date": "2026-12-07T14:30:00.000Z",
+      "home": "Hajer",
+      "away": "Al Wehda",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Profesional - Clausura - Play Offs",
+      "country": "Argentina",
+      "competitionId": "naYhNOaA",
+      "sourcePath": "/calcio/argentina/liga-profesional/",
+      "score": {
+        "home": 6,
+        "away": 1
+      },
+      "id": "zDrbtcsn",
+      "date": "2026-12-06T22:00:00.000Z",
+      "home": "River Plate",
+      "away": "Independiente",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Profesional - Clausura - Play Offs",
+      "country": "Argentina",
+      "competitionId": "naYhNOaA",
+      "sourcePath": "/calcio/argentina/liga-profesional/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "noRACLNs",
+      "date": "2026-12-07T01:00:00.000Z",
+      "home": "Rosario",
+      "away": "Boca Juniors",
+      "status": "FT"
+    },
+    {
+      "league": "Primera Nacional - Play Off Promozione",
+      "country": "Argentina",
+      "competitionId": "QTNHA4p4",
+      "sourcePath": "/calcio/argentina/primera-nacional/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "tWjQhW3d",
+      "date": "2026-12-06T22:00:00.000Z",
+      "home": "Atletico Atlanta",
+      "away": "Deportivo Madryn",
+      "status": "FT"
+    },
+    {
+      "league": "Primera Nacional - Play Off Promozione",
+      "country": "Argentina",
+      "competitionId": "QTNHA4p4",
+      "sourcePath": "/calcio/argentina/primera-nacional/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "CCn1Uvb4",
+      "date": "2026-12-07T00:00:00.000Z",
+      "home": "Tristan Suarez",
+      "away": "Colon",
+      "status": "FT"
+    },
+    {
+      "league": "Torneo Federal - Play Off Promozione",
+      "country": "Argentina",
+      "competitionId": "l06JrDh6",
+      "sourcePath": "/calcio/argentina/torneo-federal/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "lhCi7Qo2",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "Olimpo",
+      "away": "Cipolletti",
+      "status": "FT"
+    },
+    {
+      "league": "Division di Honor",
+      "country": "Aruba",
+      "competitionId": "htKvweNB",
+      "sourcePath": "/calcio/aruba/division-di-honor/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "EqkBEz2N",
+      "date": "2026-12-07T00:00:00.000Z",
+      "home": "Caiquetio",
+      "away": "River Plate",
+      "status": "FT"
+    },
+    {
+      "league": "AFC Champions League - Prima fase",
+      "country": "Asia",
+      "competitionId": "ddxzWOqT",
+      "sourcePath": "/calcio/asia/afc-champions-league/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "n3S4XFWH",
+      "date": "2026-12-07T13:45:00.000Z",
+      "home": "Pakhtakor (Uzb)",
+      "away": "Tractor (Irn)",
+      "status": "FT"
+    },
+    {
+      "league": "AFC Champions League - Prima fase",
+      "country": "Asia",
+      "competitionId": "ddxzWOqT",
+      "sourcePath": "/calcio/asia/afc-champions-league/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "YJQCVg1U",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Al Qadsiah (Sau)",
+      "away": "Shamal (Qat)",
+      "status": "FT"
+    },
+    {
+      "league": "AFC Champions League - Prima fase",
+      "country": "Asia",
+      "competitionId": "ddxzWOqT",
+      "sourcePath": "/calcio/asia/afc-champions-league/",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "id": "Or6Mkcnn",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Al Wasl (Uae)",
+      "away": "Al-Ittihad FC (Sau)",
+      "status": "FT"
+    },
+    {
+      "league": "AFC Champions League - Prima fase",
+      "country": "Asia",
+      "competitionId": "ddxzWOqT",
+      "sourcePath": "/calcio/asia/afc-champions-league/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "4M7xnFoB",
+      "date": "2026-12-07T18:15:00.000Z",
+      "home": "Al Hilal (Sau)",
+      "away": "Al-Ain (Uae)",
+      "status": "FT"
+    },
+    {
+      "league": "AFC Champions League - Prima fase",
+      "country": "Asia",
+      "competitionId": "ddxzWOqT",
+      "sourcePath": "/calcio/asia/afc-champions-league/",
+      "score": {
+        "home": 6,
+        "away": 1
+      },
+      "id": "dd4UmyHb",
+      "date": "2026-12-07T18:15:00.000Z",
+      "home": "Al Sadd (Qat)",
+      "away": "Al Quwa Al Jawiya (Irq)",
+      "status": "FT"
+    },
+    {
+      "league": "AFC Champions League - Prima fase",
+      "country": "Asia",
+      "competitionId": "ddxzWOqT",
+      "sourcePath": "/calcio/asia/afc-champions-league/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "EkUdZy25",
+      "date": "2026-12-07T18:15:00.000Z",
+      "home": "Esteghlal F.C. (Irn)",
+      "away": "Neftchi Fargona (Uzb)",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Azerbaijan",
+      "competitionId": "Y5mO1DE2",
+      "sourcePath": "/calcio/azerbaijan/premier-league/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "tGWiH3M3",
+      "date": "2026-12-07T10:30:00.000Z",
+      "home": "Araz",
+      "away": "Qarabag",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Azerbaijan",
+      "competitionId": "Y5mO1DE2",
+      "sourcePath": "/calcio/azerbaijan/premier-league/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "tdtbeMap",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "Safa Baku",
+      "away": "Neftci Baku",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Bermuda",
+      "competitionId": "6F3eh8Tm",
+      "sourcePath": "/calcio/bermuda/premier-league/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "Im2Ltlun",
+      "date": "2026-12-06T22:30:00.000Z",
+      "home": "Devonshire Cougars",
+      "away": "Dandy Town Hornets",
+      "status": "FT"
+    },
+    {
+      "league": "Parva Liga",
+      "country": "Bulgaria",
+      "competitionId": "r9Y9rlDt",
+      "sourcePath": "/calcio/bulgaria/parva-liga/",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "id": "rqcN2QUI",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Ludogorets",
+      "away": "Cherno More",
+      "status": "FT"
+    },
+    {
+      "league": "Vtora liga",
+      "country": "Bulgaria",
+      "competitionId": "vPgupwAd",
+      "sourcePath": "/calcio/bulgaria/vtora-liga/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "8xsZ4kdn",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "CSKA Sofia II",
+      "away": "Pirin Blagoevgrad",
+      "status": "FT"
+    },
+    {
+      "league": "Liga de Primera",
+      "country": "Cile",
+      "competitionId": "0KangpCU",
+      "sourcePath": "/calcio/cile/liga-de-primera/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "0nFAqxRG",
+      "date": "2026-12-06T21:00:00.000Z",
+      "home": "Cobresal",
+      "away": "Colo Colo",
+      "status": "FT"
+    },
+    {
+      "league": "Liga de Primera",
+      "country": "Cile",
+      "competitionId": "0KangpCU",
+      "sourcePath": "/calcio/cile/liga-de-primera/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "4tcxbytA",
+      "date": "2026-12-06T21:00:00.000Z",
+      "home": "O'Higgins",
+      "away": "Coquimbo",
+      "status": "FT"
+    },
+    {
+      "league": "Liga de Primera",
+      "country": "Cile",
+      "competitionId": "0KangpCU",
+      "sourcePath": "/calcio/cile/liga-de-primera/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "4KL1obd4",
+      "date": "2026-12-06T21:00:00.000Z",
+      "home": "U. De Chile",
+      "away": "U. Calera",
+      "status": "FT"
+    },
+    {
+      "league": "Liga de Ascenso - Play Off Promozione",
+      "country": "Cile",
+      "competitionId": "d6kYgx8t",
+      "sourcePath": "/calcio/cile/liga-de-ascenso/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "2Zx43vi4",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "Antofagasta",
+      "away": "Arica",
+      "status": "FT"
+    },
+    {
+      "league": "Liga de Ascenso - Play Off Promozione",
+      "country": "Cile",
+      "competitionId": "d6kYgx8t",
+      "sourcePath": "/calcio/cile/liga-de-ascenso/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "S2sAscUp",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "San Luis",
+      "away": "Recoleta",
+      "status": "FT"
+    },
+    {
+      "league": "Cyprus League",
+      "country": "Cipro",
+      "competitionId": "EmZxlqvh",
+      "sourcePath": "/calcio/cipro/cyprus-league/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "YyEOARnB",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Omonia Aradippou",
+      "away": "Aris",
+      "status": "FT"
+    },
+    {
+      "league": "Cyprus League",
+      "country": "Cipro",
+      "competitionId": "EmZxlqvh",
+      "sourcePath": "/calcio/cipro/cyprus-league/",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "id": "l8fsBzsf",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Anorthosis",
+      "away": "AEK Larnaca",
+      "status": "FT"
+    },
+    {
+      "league": "Cyprus League",
+      "country": "Cipro",
+      "competitionId": "EmZxlqvh",
+      "sourcePath": "/calcio/cipro/cyprus-league/",
+      "score": {
+        "home": 1,
+        "away": 6
+      },
+      "id": "QBAGCmIb",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Omonia 29th May",
+      "away": "Omonia",
+      "status": "FT"
+    },
+    {
+      "league": "Primera A - Clausura - Quadrangolare",
+      "country": "Colombia",
+      "competitionId": "t0fpnjs5",
+      "sourcePath": "/calcio/colombia/primera-a/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "Qo9OwLFU",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "Ind. Medellin",
+      "away": "Atl. Nacional",
+      "status": "FT"
+    },
+    {
+      "league": "Primera A - Clausura - Quadrangolare",
+      "country": "Colombia",
+      "competitionId": "t0fpnjs5",
+      "sourcePath": "/calcio/colombia/primera-a/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "YwiHusoI",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "Once Caldas",
+      "away": "Santa Fe",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 1",
+      "country": "Congo DR",
+      "competitionId": "2qYslbGL",
+      "sourcePath": "/calcio/congo-dr/ligue-1/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "jwlNqnVb",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "AS New Soger",
+      "away": "Malole",
+      "status": "FT"
+    },
+    {
+      "league": "HNL",
+      "country": "Croazia",
+      "competitionId": "nqMxclRN",
+      "sourcePath": "/calcio/croazia/hnl/",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "id": "IcqNcEqd",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Rijeka",
+      "away": "Lok. Zagreb",
+      "status": "FT"
+    },
+    {
+      "league": "Superliga",
+      "country": "Danimarca",
+      "competitionId": "O6W7GIaF",
+      "sourcePath": "/calcio/danimarca/superliga/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "OrQTaDY1",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Viborg",
+      "away": "Sonderjyske",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Pro - Play-Offs Championship",
+      "country": "Ecuador",
+      "competitionId": "WWZFEdUR",
+      "sourcePath": "/calcio/ecuador/liga-pro/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "QgVDkrJq",
+      "date": "2026-12-06T21:30:00.000Z",
+      "home": "Barcellona SC",
+      "away": "Macara",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Francia",
+      "competitionId": "Y35Jer59",
+      "sourcePath": "/calcio/francia/ligue-2/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "vyl5azAC",
+      "date": "2026-12-07T19:45:00.000Z",
+      "home": "Rodez",
+      "away": "Reims",
+      "status": "FT"
+    },
+    {
+      "league": "Division One League",
+      "country": "Ghana",
+      "competitionId": "2wS2Wfks",
+      "sourcePath": "/calcio/ghana/division-one-league/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "CdGKbjb5",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "7th Wave",
+      "away": "Golden Kick",
+      "status": "FT"
+    },
+    {
+      "league": "Division One League",
+      "country": "Ghana",
+      "competitionId": "2wS2Wfks",
+      "sourcePath": "/calcio/ghana/division-one-league/",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "id": "4WCC0CTh",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "Hakla SC",
+      "away": "Semper",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Giamaica",
+      "competitionId": "YF6FF3QK",
+      "sourcePath": "/calcio/giamaica/premier-league/",
+      "score": {
+        "home": 6,
+        "away": 1
+      },
+      "id": "j90dJBGa",
+      "date": "2026-12-07T22:05:00.000Z",
+      "home": "Molynes",
+      "away": "Humble Lions",
+      "status": "FT"
+    },
+    {
+      "league": "Super League",
+      "country": "Grecia",
+      "competitionId": "d2pwJFHI",
+      "sourcePath": "/calcio/grecia/super-league/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "I99SZ6P0",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Panetolikos",
+      "away": "Atromitos",
+      "status": "FT"
+    },
+    {
+      "league": "Super League 2",
+      "country": "Grecia",
+      "competitionId": "Kfjz5IjJ",
+      "sourcePath": "/calcio/grecia/super-league-2/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "zuNEwWxf",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Chrisoupolis",
+      "away": "Kalamaria",
+      "status": "FT"
+    },
+    {
+      "league": "Super League 2",
+      "country": "Grecia",
+      "competitionId": "Kfjz5IjJ",
+      "sourcePath": "/calcio/grecia/super-league-2/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "8hLMyA76",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Pyrgos",
+      "away": "Athens Kallithea",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Nacional - Apertura - Play Offs",
+      "country": "Honduras",
+      "competitionId": "YeUwzehC",
+      "sourcePath": "/calcio/honduras/liga-nacional/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "8bK8adw2",
+      "date": "2026-12-06T23:15:00.000Z",
+      "home": "Real Espana",
+      "away": "Estrella Roja",
+      "status": "FT"
+    },
+    {
+      "league": "League Cup - Play Off delle Perdenti",
+      "country": "Hong Kong",
+      "competitionId": "AJm2XIUO",
+      "sourcePath": "/calcio/hong-kong/league-cup/",
+      "score": {
+        "home": 1,
+        "away": 6
+      },
+      "id": "8A8pWbSh",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Tai Po",
+      "away": "Kitchee",
+      "status": "FT"
+    },
+    {
+      "league": "IFL",
+      "country": "India",
+      "competitionId": "OQyqbHWB",
+      "sourcePath": "/calcio/india/ifl/",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "id": "W6Y4clVN",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "Nagaland United",
+      "away": "Chanmari",
+      "status": "FT"
+    },
+    {
+      "league": "Championship",
+      "country": "Indonesia",
+      "competitionId": "d2aahzHp",
+      "sourcePath": "/calcio/indonesia/championship/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "zThcB2wg",
+      "date": "2026-12-07T08:30:00.000Z",
+      "home": "Persiku Kudus",
+      "away": "Sumsel United",
+      "status": "FT"
+    },
+    {
+      "league": "Championship",
+      "country": "Indonesia",
+      "competitionId": "d2aahzHp",
+      "sourcePath": "/calcio/indonesia/championship/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "GKiLcbRq",
+      "date": "2026-12-07T08:30:00.000Z",
+      "home": "RANS Nusantara",
+      "away": "Barito Putera",
+      "status": "FT"
+    },
+    {
+      "league": "National League Sud",
+      "country": "Inghilterra",
+      "competitionId": "QPXiMdx8",
+      "sourcePath": "/calcio/inghilterra/national-league-sud/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "IibzU71c",
+      "date": "2026-12-07T19:45:00.000Z",
+      "home": "Chelmsford",
+      "away": "Hemel Hempstead",
+      "status": "FT"
+    },
+    {
+      "league": "Southern League Premier Central",
+      "country": "Inghilterra",
+      "competitionId": "I5paWyvs",
+      "sourcePath": "/calcio/inghilterra/southern-league-premier-central/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "EBDpEYRi",
+      "date": "2026-12-07T19:45:00.000Z",
+      "home": "Redditch",
+      "away": "Banbury",
+      "status": "FT"
+    },
+    {
+      "league": "FA Cup",
+      "country": "Inghilterra",
+      "competitionId": "lYQtaqPQ",
+      "sourcePath": "/calcio/inghilterra/fa-cup/",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "id": "x8g4JdU7",
+      "date": "2026-12-07T19:30:00.000Z",
+      "home": "Guiseley",
+      "away": "Notts County",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League Cup",
+      "country": "Inghilterra",
+      "competitionId": "rDtEtaDn",
+      "sourcePath": "/calcio/inghilterra/premier-league-cup/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "8YEN706c",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Coventry U21",
+      "away": "Bromley U21",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League Cup",
+      "country": "Inghilterra",
+      "competitionId": "rDtEtaDn",
+      "sourcePath": "/calcio/inghilterra/premier-league-cup/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "tSMypcEj",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Plymouth U21",
+      "away": "Bournemouth U21",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League Cup",
+      "country": "Inghilterra",
+      "competitionId": "rDtEtaDn",
+      "sourcePath": "/calcio/inghilterra/premier-league-cup/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "6oG8gAom",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Preston U21",
+      "away": "Burnley U21",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League Cup",
+      "country": "Inghilterra",
+      "competitionId": "rDtEtaDn",
+      "sourcePath": "/calcio/inghilterra/premier-league-cup/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "Au0425UH",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Sheffield Utd U21",
+      "away": "Brighton U21",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League Cup",
+      "country": "Inghilterra",
+      "competitionId": "rDtEtaDn",
+      "sourcePath": "/calcio/inghilterra/premier-league-cup/",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "id": "M5WJWXLq",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Stockport U21",
+      "away": "Leeds U21",
+      "status": "FT"
+    },
+    {
+      "league": "Baller League - UK",
+      "country": "Inghilterra",
+      "competitionId": "Q7cwvk2U",
+      "sourcePath": "/calcio/inghilterra/baller-league-uk/",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "id": "U1Yg1IwH",
+      "date": "2026-12-07T17:15:00.000Z",
+      "home": "Toma",
+      "away": "Deportrio",
+      "status": "FT"
+    },
+    {
+      "league": "Baller League - UK",
+      "country": "Inghilterra",
+      "competitionId": "Q7cwvk2U",
+      "sourcePath": "/calcio/inghilterra/baller-league-uk/",
+      "score": {
+        "home": 6,
+        "away": 1
+      },
+      "id": "GIW1ad8T",
+      "date": "2026-12-07T18:05:00.000Z",
+      "home": "SDS",
+      "away": "Clutch",
+      "status": "FT"
+    },
+    {
+      "league": "Baller League - UK",
+      "country": "Inghilterra",
+      "competitionId": "Q7cwvk2U",
+      "sourcePath": "/calcio/inghilterra/baller-league-uk/",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "id": "n1NXgzWj",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "NDL",
+      "away": "Prime",
+      "status": "FT"
+    },
+    {
+      "league": "Baller League - UK",
+      "country": "Inghilterra",
+      "competitionId": "Q7cwvk2U",
+      "sourcePath": "/calcio/inghilterra/baller-league-uk/",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "id": "veAJHwOc",
+      "date": "2026-12-07T20:05:00.000Z",
+      "home": "VZN",
+      "away": "Gold Devils",
+      "status": "FT"
+    },
+    {
+      "league": "Baller League - UK",
+      "country": "Inghilterra",
+      "competitionId": "Q7cwvk2U",
+      "sourcePath": "/calcio/inghilterra/baller-league-uk/",
+      "score": {
+        "home": 5,
+        "away": 2
+      },
+      "id": "nLDRFHhA",
+      "date": "2026-12-07T21:00:00.000Z",
+      "home": "Wembley Rangers",
+      "away": "P17 FC",
+      "status": "FT"
+    },
+    {
+      "league": "Baller League - UK",
+      "country": "Inghilterra",
+      "competitionId": "Q7cwvk2U",
+      "sourcePath": "/calcio/inghilterra/baller-league-uk/",
+      "score": {
+        "home": 7,
+        "away": 6
+      },
+      "id": "x2fbc9xq",
+      "date": "2026-12-07T21:50:00.000Z",
+      "home": "RTG FC",
+      "away": "N5",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "CfyVgdb6",
+      "date": "2026-12-07T10:30:00.000Z",
+      "home": "Kara Gostar",
+      "away": "Naft Bandar Abbas",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "KKvwhzTI",
+      "date": "2026-12-07T10:30:00.000Z",
+      "home": "Niroye Zamini",
+      "away": "Besat Kermanshah",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "CEROFwLP",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Mes Kerman",
+      "away": "Ario Eslamshahr",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "UDG28eDa",
+      "date": "2026-12-07T11:30:00.000Z",
+      "home": "Fard",
+      "away": "Novin Ahvaz",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "id": "MmDfAHrm",
+      "date": "2026-12-07T11:30:00.000Z",
+      "home": "Saipa",
+      "away": "Pars Janoobi Jam",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "2REA6ZsC",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "Naft M.I.S",
+      "away": "Mes Rafsanjan",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "8QtrlRRp",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Shahin Bandar Ameri",
+      "away": "Naft Gachsaran",
+      "status": "FT"
+    },
+    {
+      "league": "Azadegan League",
+      "country": "Iran",
+      "competitionId": "dQNDMiYb",
+      "sourcePath": "/calcio/iran/azadegan-league/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "KEmTBUJi",
+      "date": "2026-12-07T13:45:00.000Z",
+      "home": "Shenavarsazi Qeshm",
+      "away": "Havadar SC",
+      "status": "FT"
+    },
+    {
+      "league": "Ligat ha'Al",
+      "country": "Israele",
+      "competitionId": "rHJ2vy1B",
+      "sourcePath": "/calcio/israele/ligat-ha-al/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "MXOaRu0E",
+      "date": "2026-12-07T17:45:00.000Z",
+      "home": "Netanya",
+      "away": "M. Petach Tikva",
+      "status": "FT"
+    },
+    {
+      "league": "Ligat ha'Al",
+      "country": "Israele",
+      "competitionId": "rHJ2vy1B",
+      "sourcePath": "/calcio/israele/ligat-ha-al/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "CpCoIyN0",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Sakhnin",
+      "away": "H. Tel Aviv",
+      "status": "FT"
+    },
+    {
+      "league": "Leumit League",
+      "country": "Israele",
+      "competitionId": "QeijuHo5",
+      "sourcePath": "/calcio/israele/leumit-league/",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "id": "SbLp8q3T",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Bnei Yehuda",
+      "away": "Maccabi Jaffa",
+      "status": "FT"
+    },
+    {
+      "league": "Leumit League",
+      "country": "Israele",
+      "competitionId": "QeijuHo5",
+      "sourcePath": "/calcio/israele/leumit-league/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "U1vccSlB",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Kiryat Gat",
+      "away": "Hapoel Kfar Shalem",
+      "status": "FT"
+    },
+    {
+      "league": "Leumit League",
+      "country": "Israele",
+      "competitionId": "QeijuHo5",
+      "sourcePath": "/calcio/israele/leumit-league/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "veGMDmZi",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "M. Herzliya",
+      "away": "H. Ironi Rishon",
+      "status": "FT"
+    },
+    {
+      "league": "Leumit League",
+      "country": "Israele",
+      "competitionId": "QeijuHo5",
+      "sourcePath": "/calcio/israele/leumit-league/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "KYHxA5YG",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "MS Kafr Qasim",
+      "away": "Maccabi Bnei Raina",
+      "status": "FT"
+    },
+    {
+      "league": "Serie A",
+      "country": "Italia",
+      "competitionId": "COuk57Ci",
+      "sourcePath": "/calcio/italia/serie-a/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "YkqkMrvg",
+      "date": "2026-12-07T17:30:00.000Z",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "status": "FT"
+    },
+    {
+      "league": "Serie A",
+      "country": "Italia",
+      "competitionId": "COuk57Ci",
+      "sourcePath": "/calcio/italia/serie-a/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "vXJqgpA6",
+      "date": "2026-12-07T19:45:00.000Z",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "status": "FT"
+    },
+    {
+      "league": "Serie C - Girone C",
+      "country": "Italia",
+      "competitionId": "MsYTtKp0",
+      "sourcePath": "/calcio/italia/serie-c-girone-c/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "vwJ5uAID",
+      "date": "2026-12-07T19:45:00.000Z",
+      "home": "Monopoli",
+      "away": "Giugliano",
+      "status": "FT"
+    },
+    {
+      "league": "Primavera 1",
+      "country": "Italia",
+      "competitionId": "tWO9gjI2",
+      "sourcePath": "/calcio/italia/primavera-1/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "80ixROH0",
+      "date": "2026-12-07T14:00:00.000Z",
+      "home": "Cesena U20",
+      "away": "Juventus U20",
+      "status": "FT"
+    },
+    {
+      "league": "Superliga",
+      "country": "Kosovo",
+      "competitionId": "EDEvdFa7",
+      "sourcePath": "/calcio/kosovo/superliga/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "Q5VroA4m",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Drita",
+      "away": "Dukagjini",
+      "status": "FT"
+    },
+    {
+      "league": "Superliga",
+      "country": "Kosovo",
+      "competitionId": "EDEvdFa7",
+      "sourcePath": "/calcio/kosovo/superliga/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "bJTjqlZa",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Prishtina",
+      "away": "Gjilani",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "id": "hjl07PZ9",
+      "date": "2026-12-07T10:00:00.000Z",
+      "home": "Paynesville",
+      "away": "Golden Dream",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "dSjLfnj4",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "BEA Mountain",
+      "away": "Downtown",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "4hfThQKG",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "Discoveries",
+      "away": "Heaven Eleven",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "x6hyi4kT",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "LISCR FC",
+      "away": "Borough",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "id": "ABhDd8Li",
+      "date": "2026-12-07T12:30:00.000Z",
+      "home": "Watanga",
+      "away": "Shaita",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "id": "Kxjh9o5c",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Black Man Warrior",
+      "away": "Freeport",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "0Gi8534M",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Fassell",
+      "away": "NPA Anchors",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "id": "8lq7orDj",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Gardnersville",
+      "away": "District 17",
+      "status": "FT"
+    },
+    {
+      "league": "LFA First Division",
+      "country": "Liberia",
+      "competitionId": "dfPeaR6k",
+      "sourcePath": "/calcio/liberia/lfa-first-division/",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "id": "Wbrv0sSq",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "LPRC Oiler",
+      "away": "Wologizi",
+      "status": "FT"
+    },
+    {
+      "league": "1. MFL",
+      "country": "Macedonia del Nord",
+      "competitionId": "86Ja30cq",
+      "sourcePath": "/calcio/macedonia-del-nord/1-mfl/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "jm94MoaB",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Shkendija Haracine",
+      "away": "Vardar",
+      "status": "FT"
+    },
+    {
+      "league": "1. MFL",
+      "country": "Macedonia del Nord",
+      "competitionId": "86Ja30cq",
+      "sourcePath": "/calcio/macedonia-del-nord/1-mfl/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "KMkUx7qh",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Tikves",
+      "away": "Sileks",
+      "status": "FT"
+    },
+    {
+      "league": "Liga MX - Apertura - Play Offs",
+      "country": "Messico",
+      "competitionId": "bm2Vlsfl",
+      "sourcePath": "/calcio/messico/liga-mx/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "lnuBRO7c",
+      "date": "2026-12-07T02:07:00.000Z",
+      "home": "Guadalajara",
+      "away": "Monterrey",
+      "status": "FT"
+    },
+    {
+      "league": "Mondiali U17 - Play Off",
+      "country": "Mondo",
+      "competitionId": "INHpQ3aR",
+      "sourcePath": "/calcio/mondo/u17-campionato-mondo/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "6eX33lV6",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Giappone U17",
+      "away": "Francia U17",
+      "status": "FT"
+    },
+    {
+      "league": "Amichevoli Internazionali - Femminile",
+      "country": "Mondo",
+      "competitionId": "QTSAtekc",
+      "sourcePath": "/calcio/mondo/friendly-international-donne/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "ID5WS2M6",
+      "date": "2026-12-06T21:00:00.000Z",
+      "home": "Saint Vincent e Grenadine U20",
+      "away": "Antigua & Barbuda U20 D",
+      "status": "FT"
+    },
+    {
+      "league": "Amichevoli Internazionali - Femminile",
+      "country": "Mondo",
+      "competitionId": "QTSAtekc",
+      "sourcePath": "/calcio/mondo/friendly-international-donne/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "Qw9vRtiJ",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "Grenada U20",
+      "away": "Dominica U20 D",
+      "status": "FT"
+    },
+    {
+      "league": "M League",
+      "country": "Myanmar",
+      "competitionId": "CW8cUyfB",
+      "sourcePath": "/calcio/myanmar/m-league/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "6BoCnhqT",
+      "date": "2026-12-07T09:00:00.000Z",
+      "home": "Dagon",
+      "away": "Chinland",
+      "status": "FT"
+    },
+    {
+      "league": "M League",
+      "country": "Myanmar",
+      "competitionId": "CW8cUyfB",
+      "sourcePath": "/calcio/myanmar/m-league/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "zRyrsW6j",
+      "date": "2026-12-07T09:00:00.000Z",
+      "home": "Yangon City",
+      "away": "Ispe FC",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Primera - Apertura - Vincitori",
+      "country": "Nicaragua",
+      "competitionId": "6R9dHd1C",
+      "sourcePath": "/calcio/nicaragua/liga-primera/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "GQS3W8XN",
+      "date": "2026-12-07T00:00:00.000Z",
+      "home": "Diriangen",
+      "away": "Esteli",
+      "status": "FT"
+    },
+    {
+      "league": "NNL",
+      "country": "Nigeria",
+      "competitionId": "2FBptFyj",
+      "sourcePath": "/calcio/nigeria/nnl/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "SvXtjJvJ",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "Smart City",
+      "away": "Akubudike",
+      "status": "FT"
+    },
+    {
+      "league": "CONCACAF Central American Cup - Play Off",
+      "country": "Nord e Centro America",
+      "competitionId": "G2FxT7AE",
+      "sourcePath": "/calcio/nord-e-centro-america/concacaf-central-american-cup/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "j9rEdj9d",
+      "date": "2026-12-07T00:00:00.000Z",
+      "home": "Alajuelense (Cos)",
+      "away": "Cartagines (Cos)",
+      "status": "FT"
+    },
+    {
+      "league": "Eerste Divisie",
+      "country": "Olanda",
+      "competitionId": "6Nl8nagD",
+      "sourcePath": "/calcio/olanda/eerste-divisie/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "8IfbgCo4",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Dordrecht",
+      "away": "Vitesse",
+      "status": "FT"
+    },
+    {
+      "league": "Eerste Divisie",
+      "country": "Olanda",
+      "competitionId": "6Nl8nagD",
+      "sourcePath": "/calcio/olanda/eerste-divisie/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "lddEkUpT",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Jong AZ",
+      "away": "Oss",
+      "status": "FT"
+    },
+    {
+      "league": "Eerste Divisie",
+      "country": "Olanda",
+      "competitionId": "6Nl8nagD",
+      "sourcePath": "/calcio/olanda/eerste-divisie/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "INlXWIZP",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Jong PSV",
+      "away": "De Graafschap",
+      "status": "FT"
+    },
+    {
+      "league": "Eerste Divisie",
+      "country": "Olanda",
+      "competitionId": "6Nl8nagD",
+      "sourcePath": "/calcio/olanda/eerste-divisie/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "ptcqp88j",
+      "date": "2026-12-07T19:00:00.000Z",
+      "home": "Jong Utrecht",
+      "away": "Almere City",
+      "status": "FT"
+    },
+    {
+      "league": "Copa Paraguay",
+      "country": "Paraguay",
+      "competitionId": "tvOJRWN2",
+      "sourcePath": "/calcio/paraguay/copa-paraguay/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "tUyQq0pC",
+      "date": "2026-12-06T22:00:00.000Z",
+      "home": "Sol De America",
+      "away": "Recoleta",
+      "status": "FT"
+    },
+    {
+      "league": "Ekstraklasa",
+      "country": "Polonia",
+      "competitionId": "lrMHUHDc",
+      "sourcePath": "/calcio/polonia/ekstraklasa/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "MFLIoFpT",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Plock",
+      "away": "Slask",
+      "status": "FT"
+    },
+    {
+      "league": "Division 1",
+      "country": "Polonia",
+      "competitionId": "Qo6off6p",
+      "sourcePath": "/calcio/polonia/division-1/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "SxraYjw2",
+      "date": "2026-12-07T16:30:00.000Z",
+      "home": "Polonia B.",
+      "away": "Termalica B-B.",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Portugal",
+      "country": "Portogallo",
+      "competitionId": "UmMRoGzp",
+      "sourcePath": "/calcio/portogallo/liga-portugal/",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "id": "bysT1EgB",
+      "date": "2026-12-07T20:15:00.000Z",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Portugal 2",
+      "country": "Portogallo",
+      "competitionId": "hSUajdSS",
+      "sourcePath": "/calcio/portogallo/liga-portugal-2/",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "id": "WzKyjM3E",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Leiria",
+      "away": "Chaves",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Next Gen U23",
+      "country": "Portogallo",
+      "competitionId": "z9Lscb4e",
+      "sourcePath": "/calcio/portogallo/liga-next-gen-u23/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "lbHJBfJq",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Gil Vicente U23",
+      "away": "Leixoes U23",
+      "status": "FT"
+    },
+    {
+      "league": "Liga Next Gen U23",
+      "country": "Portogallo",
+      "competitionId": "z9Lscb4e",
+      "sourcePath": "/calcio/portogallo/liga-next-gen-u23/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "xxPXKbdc",
+      "date": "2026-12-07T14:00:00.000Z",
+      "home": "Braga U23",
+      "away": "Academico Viseu U23",
+      "status": "FT"
+    },
+    {
+      "league": "LDF - Apertura - Play Offs",
+      "country": "Repubblica Dominicana",
+      "competitionId": "WOHJMDoA",
+      "sourcePath": "/calcio/repubblica-dominicana/ldf/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "xKTvy256",
+      "date": "2026-12-06T22:00:00.000Z",
+      "home": "Moca",
+      "away": "Vega Real",
+      "status": "FT"
+    },
+    {
+      "league": "Superliga",
+      "country": "Romania",
+      "competitionId": "GILi6JC9",
+      "sourcePath": "/calcio/romania/superliga/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "fFWEArT8",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "Sepsi Sf. Gheorghe",
+      "away": "Corvinul",
+      "status": "FT"
+    },
+    {
+      "league": "Superliga",
+      "country": "Romania",
+      "competitionId": "GILi6JC9",
+      "sourcePath": "/calcio/romania/superliga/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "OCkkfNrS",
+      "date": "2026-12-07T18:00:00.000Z",
+      "home": "Din. Bucuresti",
+      "away": "Otelul",
+      "status": "FT"
+    },
+    {
+      "league": "Premiership",
+      "country": "Scozia",
+      "competitionId": "tGwiyvJ1",
+      "sourcePath": "/calcio/scozia/premiership/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "tGUkRyg5",
+      "date": "2026-12-07T20:00:00.000Z",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "status": "FT"
+    },
+    {
+      "league": "Super Liga",
+      "country": "Serbia",
+      "competitionId": "jVhkb1QE",
+      "sourcePath": "/calcio/serbia/super-liga/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "v3GU83XI",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Radnicki Nis",
+      "away": "IMT Novi Beograd",
+      "status": "FT"
+    },
+    {
+      "league": "Super Liga",
+      "country": "Serbia",
+      "competitionId": "jVhkb1QE",
+      "sourcePath": "/calcio/serbia/super-liga/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "tQPzKTuK",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "OFK Belgrado",
+      "away": "Cukaricki",
+      "status": "FT"
+    },
+    {
+      "league": "Prva Liga",
+      "country": "Serbia",
+      "competitionId": "YsBHc9Mb",
+      "sourcePath": "/calcio/serbia/prva-liga/",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "id": "8SZI87JE",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Napredak",
+      "away": "Javor",
+      "status": "FT"
+    },
+    {
+      "league": "LaLiga",
+      "country": "Spagna",
+      "competitionId": "QVmLl54o",
+      "sourcePath": "/calcio/spagna/laliga/",
+      "score": {
+        "home": 6,
+        "away": 1
+      },
+      "id": "pIzQUm43",
+      "date": "2026-12-07T20:00:00.000Z",
+      "home": "Siviglia",
+      "away": "Malaga",
+      "status": "FT"
+    },
+    {
+      "league": "LaLiga2",
+      "country": "Spagna",
+      "competitionId": "vZiPmPJi",
+      "sourcePath": "/calcio/spagna/laliga2/",
+      "score": {
+        "home": 4,
+        "away": 3
+      },
+      "id": "MFmgoVX0",
+      "date": "2026-12-07T15:15:00.000Z",
+      "home": "Burgos CF",
+      "away": "Cadice",
+      "status": "FT"
+    },
+    {
+      "league": "LaLiga2",
+      "country": "Spagna",
+      "competitionId": "vZiPmPJi",
+      "sourcePath": "/calcio/spagna/laliga2/",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "id": "QqrQaUnf",
+      "date": "2026-12-07T17:30:00.000Z",
+      "home": "Cordoba",
+      "away": "Las Palmas",
+      "status": "FT"
+    },
+    {
+      "league": "Primera RFEF - Group 1",
+      "country": "Spagna",
+      "competitionId": "Q1n2ONwf",
+      "sourcePath": "/calcio/spagna/primera-rfef-group-1/",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "id": "8M8tH8em",
+      "date": "2026-12-07T15:00:00.000Z",
+      "home": "AD Merida",
+      "away": "Zamora",
+      "status": "FT"
+    },
+    {
+      "league": "Primera RFEF - Group 1",
+      "country": "Spagna",
+      "competitionId": "Q1n2ONwf",
+      "sourcePath": "/calcio/spagna/primera-rfef-group-1/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "tz7lFnQa",
+      "date": "2026-12-07T17:15:00.000Z",
+      "home": "Mirandes",
+      "away": "CD Extremadura",
+      "status": "FT"
+    },
+    {
+      "league": "Primera RFEF - Group 2",
+      "country": "Spagna",
+      "competitionId": "8Qy7Nsg0",
+      "sourcePath": "/calcio/spagna/primera-rfef-group-2/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "raFZSgxo",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Atl. Madrid B",
+      "away": "Rayo Majadahonda",
+      "status": "FT"
+    },
+    {
+      "league": "Primera RFEF - Group 2",
+      "country": "Spagna",
+      "competitionId": "8Qy7Nsg0",
+      "sourcePath": "/calcio/spagna/primera-rfef-group-2/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "dthnfWzp",
+      "date": "2026-12-07T19:30:00.000Z",
+      "home": "Saragozza",
+      "away": "Aguilas FC",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Sudan",
+      "competitionId": "C8GbNR5e",
+      "sourcePath": "/calcio/sudan/premier-league/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "zsYF70OG",
+      "date": "2026-12-07T16:00:00.000Z",
+      "home": "Hilal Alsahil",
+      "away": "Al Merrikh El Girba",
+      "status": "FT"
+    },
+    {
+      "league": "SML",
+      "country": "Suriname",
+      "competitionId": "Wdt71zsU",
+      "sourcePath": "/calcio/suriname/sml/",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "id": "AB83NB36",
+      "date": "2026-12-06T22:00:00.000Z",
+      "home": "Robinhood",
+      "away": "SV Transvaal",
+      "status": "FT"
+    },
+    {
+      "league": "Thai League 1",
+      "country": "Thailandia",
+      "competitionId": "hOlyBdW0",
+      "sourcePath": "/calcio/thailandia/thai-league-1/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "zRZkrifd",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Prachuap",
+      "away": "Pathum United",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "id": "I3OuK8Is",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "AS Agareb",
+      "away": "AS Gabes",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "id": "SG6LWo2m",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Bouchamma",
+      "away": "Kairouanaise",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "n3n9xHY8",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "BS Bouhajla",
+      "away": "Sfax Railways",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "id": "f9aNEDt2",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "EM Mahdia",
+      "away": "ES Beni-Khalled",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "bsQeGQH6",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Msaken",
+      "away": "Megrine",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "id": "67T3E4nJ",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "OC Kerkennah",
+      "away": "Soliman",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "WpLkx8vQ",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Sporting Ben Arous",
+      "away": "Stade Soussien",
+      "status": "FT"
+    },
+    {
+      "league": "Ligue 2",
+      "country": "Tunisia",
+      "competitionId": "xQMqjX42",
+      "sourcePath": "/calcio/tunisia/ligue-2/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "QTRmInmf",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "US Tataouine",
+      "away": "Chebba",
+      "status": "FT"
+    },
+    {
+      "league": "Super Lig",
+      "country": "Turchia",
+      "competitionId": "Opdcd08Q",
+      "sourcePath": "/calcio/turchia/super-lig/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "6yDyEWlK",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Kasimpasa",
+      "away": "Goztepe",
+      "status": "FT"
+    },
+    {
+      "league": "1. Lig",
+      "country": "Turchia",
+      "competitionId": "Spw6Az1D",
+      "sourcePath": "/calcio/turchia/1-lig/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "0bfx4tgJ",
+      "date": "2026-12-07T14:00:00.000Z",
+      "home": "Igdir FK",
+      "away": "Sivasspor",
+      "status": "FT"
+    },
+    {
+      "league": "1. Lig",
+      "country": "Turchia",
+      "competitionId": "Spw6Az1D",
+      "sourcePath": "/calcio/turchia/1-lig/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "xtmHGJxP",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Erokspor",
+      "away": "Pendikspor",
+      "status": "FT"
+    },
+    {
+      "league": "1. Lig",
+      "country": "Turchia",
+      "competitionId": "Spw6Az1D",
+      "sourcePath": "/calcio/turchia/1-lig/",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "id": "hhsORqoQ",
+      "date": "2026-12-07T17:00:00.000Z",
+      "home": "Karagumruk",
+      "away": "Vanspor FK",
+      "status": "FT"
+    },
+    {
+      "league": "3. Lig Group 3",
+      "country": "Turchia",
+      "competitionId": "ChwgcrNJ",
+      "sourcePath": "/calcio/turchia/3-lig-group-3/",
+      "score": {
+        "home": 2,
+        "away": 5
+      },
+      "id": "nDFIoTgJ",
+      "date": "2026-12-07T10:00:00.000Z",
+      "home": "Karakopru",
+      "away": "Erciyes 38",
+      "status": "FT"
+    },
+    {
+      "league": "U19 League",
+      "country": "Turchia",
+      "competitionId": "UogUQq03",
+      "sourcePath": "/calcio/turchia/u19-league/",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "id": "vBSsmdq9",
+      "date": "2026-12-07T12:00:00.000Z",
+      "home": "Kasimpasa U19",
+      "away": "Goztepe U19",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Ucraina",
+      "competitionId": "Myjs3vp6",
+      "sourcePath": "/calcio/ucraina/premier-league/",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "id": "lpbMF57C",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Veres-Rivne",
+      "away": "Livyi Bereg",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Ucraina",
+      "competitionId": "Myjs3vp6",
+      "sourcePath": "/calcio/ucraina/premier-league/",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "id": "McdUDqxP",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Zorya",
+      "away": "Kudrivka",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League 2",
+      "country": "Ucraina",
+      "competitionId": "Gzf0srBS",
+      "sourcePath": "/calcio/ucraina/premier-league-2/",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "id": "YB6jYIXH",
+      "date": "2026-12-07T10:00:00.000Z",
+      "home": "Bukovyna U21",
+      "away": "Ch. Odesa U21",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League 2",
+      "country": "Ucraina",
+      "competitionId": "Gzf0srBS",
+      "sourcePath": "/calcio/ucraina/premier-league-2/",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "id": "Qo3rzu35",
+      "date": "2026-12-07T10:00:00.000Z",
+      "home": "Din. Kiev U21",
+      "away": "FC Kharkiv U21",
+      "status": "FT"
+    },
+    {
+      "league": "Premier League",
+      "country": "Uganda",
+      "competitionId": "EFmsCyda",
+      "sourcePath": "/calcio/uganda/premier-league/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "MVZZzdNM",
+      "date": "2026-12-07T13:00:00.000Z",
+      "home": "Kitara",
+      "away": "Mbarara City",
+      "status": "FT"
+    },
+    {
+      "league": "Liga AUF Uruguaya - Play Off",
+      "country": "Uruguay",
+      "competitionId": "r9s6zO6P",
+      "sourcePath": "/calcio/uruguay/liga-auf-uruguaya/",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "id": "z16fIAG8",
+      "date": "2026-12-06T22:00:00.000Z",
+      "home": "Penarol",
+      "away": "Liverpool M.",
+      "status": "FT"
+    },
+    {
+      "league": "MLS - Play Off",
+      "country": "USA",
+      "competitionId": "CQv5qrFt",
+      "sourcePath": "/calcio/usa/mls/",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "id": "ERXlNYiI",
+      "date": "2026-12-06T23:30:00.000Z",
+      "home": "Vancouver Whitecaps",
+      "away": "San Jose Earthquakes",
+      "status": "FT"
+    },
+    {
+      "league": "V.League 1",
+      "country": "Vietnam",
+      "competitionId": "CGXGiMTB",
+      "sourcePath": "/calcio/vietnam/v-league-1/",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "id": "A9Lt6uDU",
+      "date": "2026-12-07T11:00:00.000Z",
+      "home": "Da Nang",
+      "away": "Viettel",
+      "status": "FT"
     }
   ]
 }
