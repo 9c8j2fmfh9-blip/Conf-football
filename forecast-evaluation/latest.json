@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-08T03:38:11.535Z",
+  "evaluatedAt": "2026-12-10T23:01:27.352Z",
   "lastCapturedAt": "2026-12-07T13:45:39.492Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1760,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1087,
+  "settled": 1088,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3367,11 +3367,6 @@
     {
       "key": "[\"open_FRA_2_ligue-2_2026-12-07_rodez_aveyron_football_stade_de_reims\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_FRA_2_ligue-2_2026-12-07_rodez_aveyron_football_stade_de_reims",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-12-08_benevento_padova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-12-08_benevento_padova",
       "reason": "Identificativo calendario assente"
     }
   ],
@@ -37928,6 +37923,22 @@
       "score": {
         "home": 1,
         "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-12-08_benevento_padova\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-12-08_benevento_padova",
+      "resultId": "EJiCBq6j",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Benevento",
+      "away": "Padova",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-07T13:45:39.492Z",
+      "kickoffAt": "2026-12-08T11:30:00Z",
+      "score": {
+        "home": 3,
+        "away": 1
       },
       "markets": {}
     }
