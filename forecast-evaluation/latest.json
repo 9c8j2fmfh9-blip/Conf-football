@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-19T14:17:57.411Z",
+  "evaluatedAt": "2026-12-19T19:09:43.894Z",
   "lastCapturedAt": "2026-12-19T14:17:57.187Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1873,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1088,
+  "settled": 1109,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3420,11 +3420,6 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_1_premier-league_2026-12-19_bournemouth_coventry\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_1_premier-league_2026-12-19_bournemouth_coventry",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_1_premier-league_2026-12-19_brentford_newcastle\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_1_premier-league_2026-12-19_brentford_newcastle",
       "reason": "Identificativo calendario assente"
@@ -3437,11 +3432,6 @@
     {
       "key": "[\"open_ENG_1_premier-league_2026-12-19_chelsea_aston_villa\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_1_premier-league_2026-12-19_chelsea_aston_villa",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_1_premier-league_2026-12-19_leeds_fulham\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_1_premier-league_2026-12-19_leeds_fulham",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3475,18 +3465,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_2_championship_2026-12-19_middlesbrough_portsmouth\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_2_championship_2026-12-19_middlesbrough_portsmouth",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_2_championship_2026-12-19_norwich_city_wolverhampton_wanderers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_2_championship_2026-12-19_norwich_city_wolverhampton_wanderers",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_2_championship_2026-12-19_southampton_blackburn_rovers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_2_championship_2026-12-19_southampton_blackburn_rovers",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3505,23 +3485,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_3_league-one_2026-12-19_bromley_bradford_city\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_3_league-one_2026-12-19_bromley_bradford_city",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_3_league-one_2026-12-19_leyton_orient_notts_county\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_3_league-one_2026-12-19_leyton_orient_notts_county",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_3_league-one_2026-12-19_plymouth_argyle_mansfield_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_3_league-one_2026-12-19_plymouth_argyle_mansfield_town",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_3_league-one_2026-12-19_reading_leicester_city\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_3_league-one_2026-12-19_reading_leicester_city",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3540,43 +3505,13 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_4_league-two_2026-12-19_accrington_stanley_chesterfield\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_4_league-two_2026-12-19_accrington_stanley_chesterfield",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_4_league-two_2026-12-19_gillingham_cheltenham_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_4_league-two_2026-12-19_gillingham_cheltenham_town",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_4_league-two_2026-12-19_grimsby_town_barnet\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_4_league-two_2026-12-19_grimsby_town_barnet",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_4_league-two_2026-12-19_newport_county_oldham_athletic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_4_league-two_2026-12-19_newport_county_oldham_athletic",
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_4_league-two_2026-12-19_port_vale_rotherham_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_4_league-two_2026-12-19_port_vale_rotherham_united",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_4_league-two_2026-12-19_rochdale_bristol_rovers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_4_league-two_2026-12-19_rochdale_bristol_rovers",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_4_league-two_2026-12-19_swindon_town_tranmere_rovers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_4_league-two_2026-12-19_swindon_town_tranmere_rovers",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_4_league-two_2026-12-19_walsall_shrewsbury_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_4_league-two_2026-12-19_walsall_shrewsbury_town",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3590,38 +3525,13 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_SCO_1_premiership_2026-12-19_hibernian_st_johnstone\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-19_hibernian_st_johnstone",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_1_premiership_2026-12-19_motherwell_dundee\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-19_motherwell_dundee",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_1_premiership_2026-12-19_st_mirren_falkirk\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-19_st_mirren_falkirk",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_SCO_2_championship_2026-12-19_greenock_morton_arbroath\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_SCO_2_championship_2026-12-19_greenock_morton_arbroath",
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_SCO_2_championship_2026-12-19_livingston_dunfermline_athletic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_2_championship_2026-12-19_livingston_dunfermline_athletic",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_SCO_2_championship_2026-12-19_partick_thistle_ayr_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_SCO_2_championship_2026-12-19_partick_thistle_ayr_united",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_2_championship_2026-12-19_stenhousemuir_inverness_caledonian_thistle\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_2_championship_2026-12-19_stenhousemuir_inverness_caledonian_thistle",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3642,21 +3552,6 @@
     {
       "key": "[\"open_NED_2_eerste-divisie_2026-12-19_vvv_venlo_jong_fc_utrecht\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_NED_2_eerste-divisie_2026-12-19_vvv_venlo_jong_fc_utrecht",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_TUR_1_super-lig_2026-12-19_galatasaray_alanyaspor\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_TUR_1_super-lig_2026-12-19_galatasaray_alanyaspor",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-12-19_empoli_sampdoria\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-12-19_empoli_sampdoria",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-19_milan_como\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-19_milan_como",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -38503,6 +38398,342 @@
       "kickoffAt": "2026-12-08T11:30:00Z",
       "score": {
         "home": 3,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_1_premier-league_2026-12-19_bournemouth_coventry\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_1_premier-league_2026-12-19_bournemouth_coventry",
+      "resultId": "rPpbvc1U",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Bournemouth",
+      "away": "Coventry",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_1_premier-league_2026-12-19_leeds_fulham\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_1_premier-league_2026-12-19_leeds_fulham",
+      "resultId": "dEB1mzvo",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Leeds",
+      "away": "Fulham",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_2_championship_2026-12-19_middlesbrough_portsmouth\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_2_championship_2026-12-19_middlesbrough_portsmouth",
+      "resultId": "6PGrXstf",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_2_championship_2026-12-19_southampton_blackburn_rovers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_2_championship_2026-12-19_southampton_blackburn_rovers",
+      "resultId": "E9Api3XP",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Southampton",
+      "away": "Blackburn Rovers",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_3_league-one_2026-12-19_bromley_bradford_city\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_3_league-one_2026-12-19_bromley_bradford_city",
+      "resultId": "OjjTiKBa",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Bromley",
+      "away": "Bradford City",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_3_league-one_2026-12-19_leyton_orient_notts_county\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_3_league-one_2026-12-19_leyton_orient_notts_county",
+      "resultId": "4UiqlxBO",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Leyton Orient",
+      "away": "Notts County",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_3_league-one_2026-12-19_reading_leicester_city\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_3_league-one_2026-12-19_reading_leicester_city",
+      "resultId": "S6V06JQh",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Reading",
+      "away": "Leicester City",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_4_league-two_2026-12-19_accrington_stanley_chesterfield\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_4_league-two_2026-12-19_accrington_stanley_chesterfield",
+      "resultId": "QyQwCaQs",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Accrington Stanley",
+      "away": "Chesterfield",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_4_league-two_2026-12-19_gillingham_cheltenham_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_4_league-two_2026-12-19_gillingham_cheltenham_town",
+      "resultId": "EuV16efJ",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Gillingham",
+      "away": "Cheltenham Town",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_4_league-two_2026-12-19_grimsby_town_barnet\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_4_league-two_2026-12-19_grimsby_town_barnet",
+      "resultId": "6ZHmUbnQ",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Grimsby Town",
+      "away": "Barnet",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_4_league-two_2026-12-19_port_vale_rotherham_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_4_league-two_2026-12-19_port_vale_rotherham_united",
+      "resultId": "OY6RMGv0",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Port Vale",
+      "away": "Rotherham United",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_4_league-two_2026-12-19_rochdale_bristol_rovers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_4_league-two_2026-12-19_rochdale_bristol_rovers",
+      "resultId": "dn5ZKf9C",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Rochdale",
+      "away": "Bristol Rovers",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_4_league-two_2026-12-19_walsall_shrewsbury_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_4_league-two_2026-12-19_walsall_shrewsbury_town",
+      "resultId": "fyzkNpjt",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Walsall",
+      "away": "Shrewsbury Town",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-19_hibernian_st_johnstone\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-19_hibernian_st_johnstone",
+      "resultId": "lv9IlWjT",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Hibernian",
+      "away": "St. Johnstone",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-19_motherwell_dundee\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-19_motherwell_dundee",
+      "resultId": "pAflqAEj",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Motherwell",
+      "away": "Dundee",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-19_st_mirren_falkirk\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-19_st_mirren_falkirk",
+      "resultId": "IDkr5iyA",
+      "matchMethod": "unique-team-kickoff",
+      "home": "St. Mirren",
+      "away": "Falkirk",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_2_championship_2026-12-19_livingston_dunfermline_athletic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_2_championship_2026-12-19_livingston_dunfermline_athletic",
+      "resultId": "zwdvC3rH",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Livingston",
+      "away": "Dunfermline Athletic",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_2_championship_2026-12-19_stenhousemuir_inverness_caledonian_thistle\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_2_championship_2026-12-19_stenhousemuir_inverness_caledonian_thistle",
+      "resultId": "88P1CXgc",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Stenhousemuir",
+      "away": "Inverness Caledonian Thistle",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_TUR_1_super-lig_2026-12-19_galatasaray_alanyaspor\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_TUR_1_super-lig_2026-12-19_galatasaray_alanyaspor",
+      "resultId": "M5pSxDNk",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T16:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-12-19_empoli_sampdoria\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-12-19_empoli_sampdoria",
+      "resultId": "Cp8bBtBE",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Empoli",
+      "away": "Sampdoria",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T16:15:00Z",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-19_milan_como\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-19_milan_como",
+      "resultId": "0bvMuUzq",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Milan",
+      "away": "Como",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T17:00:00Z",
+      "score": {
+        "home": 1,
         "away": 1
       },
       "markets": {}
