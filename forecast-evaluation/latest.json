@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-19T19:09:43.894Z",
+  "evaluatedAt": "2026-12-22T02:43:56.764Z",
   "lastCapturedAt": "2026-12-19T14:17:57.187Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1873,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1109,
+  "settled": 1128,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3560,18 +3560,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_5_national-league_2026-12-19_altrincham_boreham_wood\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-19_altrincham_boreham_wood",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_5_national-league_2026-12-19_forest_green_rovers_scunthorpe_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_5_national-league_2026-12-19_forest_green_rovers_scunthorpe_united",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-19_worthing_gateshead\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-19_worthing_gateshead",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3585,38 +3575,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_GRE_1_super-league_2026-12-19_kifisia_atromitos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_GRE_1_super-league_2026-12-19_kifisia_atromitos",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-12-19_ascoli_modena\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-12-19_ascoli_modena",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-19_roma_juventus\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-19_roma_juventus",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-19_tamworth_hartlepool_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-19_tamworth_hartlepool_united",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_BEL_1_pro-league_2026-12-19_lommel_sk_raal_la_louviere\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_BEL_1_pro-league_2026-12-19_lommel_sk_raal_la_louviere",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_BEL_1_pro-league_2026-12-19_royal_charleroi_sc_racing_genk\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_BEL_1_pro-league_2026-12-19_royal_charleroi_sc_racing_genk",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_NED_1_eredivisie_2026-12-19_fc_utrecht_sc_heerenveen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_NED_1_eredivisie_2026-12-19_fc_utrecht_sc_heerenveen",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3720,28 +3680,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_TUR_1_super-lig_2026-12-20_genclerbirligi_corum\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_TUR_1_super-lig_2026-12-20_genclerbirligi_corum",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_NED_1_eredivisie_2026-12-20_n_e_c_nijmegen_ado_den_haag\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_NED_1_eredivisie_2026-12-20_n_e_c_nijmegen_ado_den_haag",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-20_fiorentina_bologna\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-20_fiorentina_bologna",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-20_fc_halifax_town_solihull_moors\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-20_fc_halifax_town_solihull_moors",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_SCO_1_premiership_2026-12-20_aberdeen_celtic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_SCO_1_premiership_2026-12-20_aberdeen_celtic",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -3792,41 +3732,6 @@
     {
       "key": "[\"open_BEL_1_pro-league_2026-12-20_standard_liege_anderlecht\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_BEL_1_pro-league_2026-12-20_standard_liege_anderlecht",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_TUR_1_super-lig_2026-12-20_samsunspor_gaziantep\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_TUR_1_super-lig_2026-12-20_samsunspor_gaziantep",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_NED_1_eredivisie_2026-12-20_feyenoord_fc_twente\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_NED_1_eredivisie_2026-12-20_feyenoord_fc_twente",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_NED_1_eredivisie_2026-12-20_sc_cambuur_fc_groningen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_NED_1_eredivisie_2026-12-20_sc_cambuur_fc_groningen",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-20_torino_cagliari\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-20_torino_cagliari",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_1_serie-a_2026-12-20_venezia_monza\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_1_serie-a_2026-12-20_venezia_monza",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-20_wealdstone_barrow\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-20_wealdstone_barrow",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ITA_2_serie-b_2026-12-20_catanzaro_arezzo\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ITA_2_serie-b_2026-12-20_catanzaro_arezzo",
       "reason": "Identificativo calendario assente"
     }
   ],
@@ -38732,6 +38637,310 @@
       "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
       "capturedAt": "2026-12-19T14:17:57.187Z",
       "kickoffAt": "2026-12-19T17:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-19_altrincham_boreham_wood\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-19_altrincham_boreham_wood",
+      "resultId": "fsatZTce",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Altrincham",
+      "away": "Boreham Wood",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T17:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-19_worthing_gateshead\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-19_worthing_gateshead",
+      "resultId": "Sl6vi2Jt",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Worthing",
+      "away": "Gateshead",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T17:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_GRE_1_super-league_2026-12-19_kifisia_atromitos\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_GRE_1_super-league_2026-12-19_kifisia_atromitos",
+      "resultId": "0QS4H48t",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Kifisia",
+      "away": "Atromitos",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T18:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-12-19_ascoli_modena\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-12-19_ascoli_modena",
+      "resultId": "zBgh0G2D",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Ascoli",
+      "away": "Modena",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T18:30:00Z",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-19_roma_juventus\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-19_roma_juventus",
+      "resultId": "8OsUw85e",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Roma",
+      "away": "Juventus",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T19:45:00Z",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-19_tamworth_hartlepool_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-19_tamworth_hartlepool_united",
+      "resultId": "KUDNYK3C",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Tamworth",
+      "away": "Hartlepool United",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T19:45:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_BEL_1_pro-league_2026-12-19_lommel_sk_raal_la_louviere\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_BEL_1_pro-league_2026-12-19_lommel_sk_raal_la_louviere",
+      "resultId": "W47mqyue",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Lommel SK",
+      "away": "RAAL La Louvière",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T19:45:00Z",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_NED_1_eredivisie_2026-12-19_fc_utrecht_sc_heerenveen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_NED_1_eredivisie_2026-12-19_fc_utrecht_sc_heerenveen",
+      "resultId": "S8lie197",
+      "matchMethod": "unique-team-kickoff",
+      "home": "FC Utrecht",
+      "away": "sc Heerenveen",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-19T20:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_TUR_1_super-lig_2026-12-20_genclerbirligi_corum\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_TUR_1_super-lig_2026-12-20_genclerbirligi_corum",
+      "resultId": "I9elpeVF",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Gençlerbirligi",
+      "away": "Çorum",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T10:30:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-20_fiorentina_bologna\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-20_fiorentina_bologna",
+      "resultId": "C0pkRULk",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T11:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-20_fc_halifax_town_solihull_moors\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-20_fc_halifax_town_solihull_moors",
+      "resultId": "ruDfmKI5",
+      "matchMethod": "unique-team-kickoff",
+      "home": "FC Halifax Town",
+      "away": "Solihull Moors",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T12:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_SCO_1_premiership_2026-12-20_aberdeen_celtic\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_SCO_1_premiership_2026-12-20_aberdeen_celtic",
+      "resultId": "fc72hEi4",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T12:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_TUR_1_super-lig_2026-12-20_samsunspor_gaziantep\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_TUR_1_super-lig_2026-12-20_samsunspor_gaziantep",
+      "resultId": "zTzMbfp9",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Samsunspor",
+      "away": "Gaziantep",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T13:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_NED_1_eredivisie_2026-12-20_feyenoord_fc_twente\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_NED_1_eredivisie_2026-12-20_feyenoord_fc_twente",
+      "resultId": "fFtwJ41E",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Feyenoord",
+      "away": "FC Twente",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T13:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_NED_1_eredivisie_2026-12-20_sc_cambuur_fc_groningen\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_NED_1_eredivisie_2026-12-20_sc_cambuur_fc_groningen",
+      "resultId": "4SOIVsoK",
+      "matchMethod": "unique-team-kickoff",
+      "home": "SC Cambuur",
+      "away": "FC Groningen",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T13:30:00Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-20_torino_cagliari\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-20_torino_cagliari",
+      "resultId": "8rYNakSE",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Torino",
+      "away": "Cagliari",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T14:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_1_serie-a_2026-12-20_venezia_monza\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_1_serie-a_2026-12-20_venezia_monza",
+      "resultId": "faWVcTdR",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Venezia",
+      "away": "Monza",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T14:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-20_wealdstone_barrow\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-20_wealdstone_barrow",
+      "resultId": "GhB2obmI",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Wealdstone",
+      "away": "Barrow",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T14:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ITA_2_serie-b_2026-12-20_catanzaro_arezzo\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ITA_2_serie-b_2026-12-20_catanzaro_arezzo",
+      "resultId": "YyUQ1TwI",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Catanzaro",
+      "away": "Arezzo",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-19T14:17:57.187Z",
+      "kickoffAt": "2026-12-20T14:00:00Z",
       "score": {
         "home": 1,
         "away": 1
