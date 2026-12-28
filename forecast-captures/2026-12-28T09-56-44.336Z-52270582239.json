@@ -1,0 +1,5315 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-28T09:56:44.336Z",
+  "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+  "deploymentRevision": "a0ddfaecd27ffd19a20463fb2df93aaa4a1fb15a",
+  "runId": "52270582239",
+  "sourceStatus": {
+    "provider": "Open Matchday",
+    "coverage": {
+      "partial": true,
+      "issue": "Calendario 2026-12-27 ancora in aggiornamento; Calendario 2026-12-28 ancora in aggiornamento; Calendario 2026-12-29 ancora in aggiornamento; Calendario 2026-12-30 ancora in aggiornamento"
+    },
+    "providerIssue": {
+      "code": "CALENDAR_UNAVAILABLE",
+      "message": "Calendario Diretta non disponibile: elenco limitato alla copertura statistica."
+    },
+    "analyzedCount": 10,
+    "returned": 10
+  },
+  "oddsStatus": {
+    "retrieved": true,
+    "available": false,
+    "source": "Sisal · foglio ufficiale",
+    "sourceUpdatedAt": "2026-12-28T09:04:54.000Z",
+    "status": {
+      "refreshing": false,
+      "base": {
+        "attemptedAt": "2026-12-28T09:56:09.696Z",
+        "updatedAt": "2026-12-28T09:56:27.604Z",
+        "available": true,
+        "sourceUpdatedAt": "2026-12-28T09:04:54.000Z"
+      },
+      "combined": {
+        "attemptedAt": "2026-12-28T09:56:09.696Z",
+        "updatedAt": "2026-12-28T09:56:43.799Z",
+        "available": true,
+        "sourceUpdatedAt": "2026-12-28T09:05:40.000Z"
+      },
+      "retryAfterMs": 565895
+    }
+  },
+  "fixtures": [
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_fylde_gateshead",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "AFC Fylde",
+      "away": "Gateshead",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "AFC Fylde",
+      "calendarAway": "Gateshead",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.95,
+          "away": 1.03
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 55,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 37,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 24,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 20,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 16,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 9,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 7,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 5,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 3,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 59,
+          "draw": 22,
+          "two": 20,
+          "doubleChance1X": 80,
+          "doubleChanceX2": 41,
+          "doubleChance12": 78,
+          "over15": 80,
+          "under15": 20,
+          "over25": 57,
+          "under25": 43,
+          "btts": 55,
+          "noBtts": 45,
+          "over35": 35,
+          "under35": 65,
+          "bttsOver25": 45,
+          "homeScore": 86,
+          "homeNoScore": 14,
+          "awayScore": 64,
+          "awayNoScore": 36,
+          "homeOver15": 58,
+          "awayOver15": 28
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 95,
+          "hits": 19,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 5,
+          "hits": 1,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": {
+        "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_fylde_gateshead",
+        "market": null,
+        "primary": null,
+        "odds": {
+          "sisal": {
+            "available": false,
+            "reason": "Quota non disponibile"
+          },
+          "bet365": {
+            "available": false,
+            "reason": "Collegamento automatico Bet365 non disponibile"
+          }
+        },
+        "alternatives": [
+          {
+            "key": "one",
+            "label": "1 · vittoria casa",
+            "score": 59,
+            "historicalScore": 70,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "draw",
+            "label": "X · pareggio",
+            "score": 22,
+            "historicalScore": 15,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "two",
+            "label": "2 · vittoria trasferta",
+            "score": 20,
+            "historicalScore": 15,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "doubleChance1X",
+            "label": "1X · doppia chance",
+            "score": 80,
+            "historicalScore": 85,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "doubleChanceX2",
+            "label": "X2 · doppia chance",
+            "score": 41,
+            "historicalScore": 30,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "doubleChance12",
+            "label": "12 · escluso pareggio",
+            "score": 78,
+            "historicalScore": 85,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "over15",
+            "label": "Over 1.5 FT",
+            "score": 80,
+            "historicalScore": 85,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "under15",
+            "label": "Under 1.5 FT",
+            "score": 20,
+            "historicalScore": 15,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "over25",
+            "label": "Over 2.5 FT",
+            "score": 57,
+            "historicalScore": 65,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "under25",
+            "label": "Under 2.5 FT",
+            "score": 43,
+            "historicalScore": 35,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "btts",
+            "label": "GG",
+            "score": 55,
+            "historicalScore": 60,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "noBtts",
+            "label": "NoGoal",
+            "score": 45,
+            "historicalScore": 40,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "over35",
+            "label": "Over 3.5 FT",
+            "score": 35,
+            "historicalScore": 45,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "under35",
+            "label": "Under 3.5 FT",
+            "score": 65,
+            "historicalScore": 55,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "bttsOver25",
+            "label": "GG + Over 2.5 FT",
+            "score": 45,
+            "historicalScore": 50,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "homeScore",
+            "label": "Segna casa · Sì",
+            "score": 86,
+            "historicalScore": 95,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "homeNoScore",
+            "label": "Segna casa · No",
+            "score": 14,
+            "historicalScore": 5,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "awayScore",
+            "label": "Segna ospite · Sì",
+            "score": 64,
+            "historicalScore": 65,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "awayNoScore",
+            "label": "Segna ospite · No",
+            "score": 36,
+            "historicalScore": 35,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "homeOver15",
+            "label": "Casa Over 1.5 gol",
+            "score": 58,
+            "historicalScore": 60,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "awayOver15",
+            "label": "Ospite Over 1.5 gol",
+            "score": 28,
+            "historicalScore": 20,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          }
+        ],
+        "minimumOdds": 1.6
+      }
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_hornchurch_boreham_wood",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "AFC Hornchurch",
+      "away": "Boreham Wood",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "AFC Hornchurch",
+      "calendarAway": "Boreham Wood",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.08,
+          "away": 1.7
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 54,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 33,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 24,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 16,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 15,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 8,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 7,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 5,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 2,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 24,
+          "draw": 24,
+          "two": 52,
+          "doubleChance1X": 48,
+          "doubleChanceX2": 76,
+          "doubleChance12": 76,
+          "over15": 77,
+          "under15": 23,
+          "over25": 53,
+          "under25": 47,
+          "btts": 54,
+          "noBtts": 46,
+          "over35": 30,
+          "under35": 70,
+          "bttsOver25": 43,
+          "homeScore": 66,
+          "homeNoScore": 34,
+          "awayScore": 82,
+          "awayNoScore": 18,
+          "homeOver15": 29,
+          "awayOver15": 51
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 5,
+          "hits": 1,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 95,
+          "hits": 19,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            1,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_altrincham_barrow",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "Altrincham",
+      "away": "Barrow",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "Altrincham",
+      "calendarAway": "Barrow",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.24,
+          "away": 1.45
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 54,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 30,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 27,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 15,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 13,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 10,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 6,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 5,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 2,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 32,
+          "draw": 26,
+          "two": 42,
+          "doubleChance1X": 58,
+          "doubleChanceX2": 68,
+          "doubleChance12": 74,
+          "over15": 75,
+          "under15": 25,
+          "over25": 50,
+          "under25": 50,
+          "btts": 54,
+          "noBtts": 46,
+          "over35": 28,
+          "under35": 72,
+          "bttsOver25": 42,
+          "homeScore": 71,
+          "homeNoScore": 29,
+          "awayScore": 76,
+          "awayNoScore": 24,
+          "homeOver15": 35,
+          "awayOver15": 42
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": {
+        "fixtureId": "open_ENG_5_national-league_2026-12-28_altrincham_barrow",
+        "market": null,
+        "primary": null,
+        "odds": {
+          "sisal": {
+            "available": false,
+            "reason": "Quota non disponibile"
+          },
+          "bet365": {
+            "available": false,
+            "reason": "Collegamento automatico Bet365 non disponibile"
+          }
+        },
+        "alternatives": [
+          {
+            "key": "one",
+            "label": "1 · vittoria casa",
+            "score": 32,
+            "historicalScore": 40,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "draw",
+            "label": "X · pareggio",
+            "score": 26,
+            "historicalScore": 20,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "two",
+            "label": "2 · vittoria trasferta",
+            "score": 42,
+            "historicalScore": 40,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "doubleChance1X",
+            "label": "1X · doppia chance",
+            "score": 58,
+            "historicalScore": 60,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "doubleChanceX2",
+            "label": "X2 · doppia chance",
+            "score": 68,
+            "historicalScore": 60,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "doubleChance12",
+            "label": "12 · escluso pareggio",
+            "score": 74,
+            "historicalScore": 80,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "over15",
+            "label": "Over 1.5 FT",
+            "score": 75,
+            "historicalScore": 75,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "under15",
+            "label": "Under 1.5 FT",
+            "score": 25,
+            "historicalScore": 25,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "over25",
+            "label": "Over 2.5 FT",
+            "score": 50,
+            "historicalScore": 70,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "under25",
+            "label": "Under 2.5 FT",
+            "score": 50,
+            "historicalScore": 30,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "btts",
+            "label": "GG",
+            "score": 54,
+            "historicalScore": 60,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "noBtts",
+            "label": "NoGoal",
+            "score": 46,
+            "historicalScore": 40,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "over35",
+            "label": "Over 3.5 FT",
+            "score": 28,
+            "historicalScore": 25,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "under35",
+            "label": "Under 3.5 FT",
+            "score": 72,
+            "historicalScore": 75,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "bttsOver25",
+            "label": "GG + Over 2.5 FT",
+            "score": 42,
+            "historicalScore": 55,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "homeScore",
+            "label": "Segna casa · Sì",
+            "score": 71,
+            "historicalScore": 75,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "homeNoScore",
+            "label": "Segna casa · No",
+            "score": 29,
+            "historicalScore": 25,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "awayScore",
+            "label": "Segna ospite · Sì",
+            "score": 76,
+            "historicalScore": 75,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "awayNoScore",
+            "label": "Segna ospite · No",
+            "score": 24,
+            "historicalScore": 25,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "homeOver15",
+            "label": "Casa Over 1.5 gol",
+            "score": 35,
+            "historicalScore": 40,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          },
+          {
+            "key": "awayOver15",
+            "label": "Ospite Over 1.5 gol",
+            "score": 42,
+            "historicalScore": 40,
+            "qualified": false,
+            "odds": {
+              "sisal": {
+                "available": false,
+                "reason": "Quota non trovata nel foglio ufficiale"
+              },
+              "bet365": {
+                "available": false,
+                "reason": "Collegamento automatico Bet365 non disponibile"
+              }
+            }
+          }
+        ],
+        "minimumOdds": 1.6
+      }
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_carlisle_united_hartlepool_united",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "Carlisle United",
+      "away": "Hartlepool United",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "Carlisle United",
+      "calendarAway": "Hartlepool United",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.52,
+          "away": 1.19
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 54,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 31,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 26,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 15,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 14,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 9,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 7,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 5,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 2,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 45,
+          "draw": 25,
+          "two": 30,
+          "doubleChance1X": 70,
+          "doubleChanceX2": 55,
+          "doubleChance12": 75,
+          "over15": 75,
+          "under15": 25,
+          "over25": 51,
+          "under25": 49,
+          "btts": 54,
+          "noBtts": 46,
+          "over35": 29,
+          "under35": 71,
+          "bttsOver25": 42,
+          "homeScore": 78,
+          "homeNoScore": 22,
+          "awayScore": 69,
+          "awayNoScore": 31,
+          "homeOver15": 45,
+          "awayOver15": 33
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_fc_halifax_town_scunthorpe_united",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "FC Halifax Town",
+      "away": "Scunthorpe United",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "FC Halifax Town",
+      "calendarAway": "Scunthorpe United",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.54,
+          "away": 1.16
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 54,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 31,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 25,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 15,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 14,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 9,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 7,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 5,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 2,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 46,
+          "draw": 25,
+          "two": 29,
+          "doubleChance1X": 71,
+          "doubleChanceX2": 54,
+          "doubleChance12": 75,
+          "over15": 75,
+          "under15": 25,
+          "over25": 51,
+          "under25": 49,
+          "btts": 54,
+          "noBtts": 46,
+          "over35": 29,
+          "under35": 71,
+          "bttsOver25": 42,
+          "homeScore": 79,
+          "homeNoScore": 21,
+          "awayScore": 69,
+          "awayNoScore": 31,
+          "homeOver15": 46,
+          "awayOver15": 32
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 10,
+          "hits": 2,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 90,
+          "hits": 18,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 90,
+          "hits": 18,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 10,
+          "hits": 2,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_sutton_united_southend_united",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "Sutton United",
+      "away": "Southend United",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "Sutton United",
+      "calendarAway": "Southend United",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.24,
+          "away": 1.76
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 59,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 37,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 29,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 18,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 18,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 11,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 9,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 7,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 3,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 27,
+          "draw": 23,
+          "two": 50,
+          "doubleChance1X": 50,
+          "doubleChanceX2": 73,
+          "doubleChance12": 77,
+          "over15": 80,
+          "under15": 20,
+          "over25": 58,
+          "under25": 42,
+          "btts": 59,
+          "noBtts": 41,
+          "over35": 35,
+          "under35": 65,
+          "bttsOver25": 48,
+          "homeScore": 71,
+          "homeNoScore": 29,
+          "awayScore": 83,
+          "awayNoScore": 17,
+          "homeOver15": 35,
+          "awayOver15": 52
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 95,
+          "hits": 19,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 5,
+          "hits": 1,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 95,
+          "hits": 19,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 5,
+          "hits": 1,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_tamworth_kidderminster_harriers",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "Tamworth",
+      "away": "Kidderminster Harriers",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "Tamworth",
+      "calendarAway": "Kidderminster Harriers",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.16,
+          "away": 1.53
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 54,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 31,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 25,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 15,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 14,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 9,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 6,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 5,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 2,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 29,
+          "draw": 25,
+          "two": 46,
+          "doubleChance1X": 54,
+          "doubleChanceX2": 71,
+          "doubleChance12": 75,
+          "over15": 75,
+          "under15": 25,
+          "over25": 50,
+          "under25": 50,
+          "btts": 54,
+          "noBtts": 46,
+          "over35": 28,
+          "under35": 72,
+          "bttsOver25": 42,
+          "homeScore": 69,
+          "homeNoScore": 31,
+          "awayScore": 78,
+          "awayNoScore": 22,
+          "homeOver15": 32,
+          "awayOver15": 45
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 65,
+          "hits": 13,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            1,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_woking_yeovil_town",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "Woking",
+      "away": "Yeovil Town",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "Woking",
+      "calendarAway": "Yeovil Town",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.48,
+          "away": 1.76
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 64,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 41,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 36,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 23,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 20,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 15,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 11,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 10,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 5,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 32,
+          "draw": 23,
+          "two": 45,
+          "doubleChance1X": 55,
+          "doubleChanceX2": 68,
+          "doubleChance12": 77,
+          "over15": 83,
+          "under15": 17,
+          "over25": 63,
+          "under25": 37,
+          "btts": 64,
+          "noBtts": 36,
+          "over35": 41,
+          "under35": 59,
+          "bttsOver25": 54,
+          "homeScore": 77,
+          "homeNoScore": 23,
+          "awayScore": 83,
+          "awayNoScore": 17,
+          "homeOver15": 43,
+          "awayOver15": 53
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 80,
+          "hits": 16,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 20,
+          "hits": 4,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.7
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 95,
+          "hits": 19,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 5,
+          "hits": 1,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 40,
+          "hits": 8,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.5
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_worthing_aldershot_town",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "home": "Worthing",
+      "away": "Aldershot Town",
+      "league": "National League",
+      "country": "England",
+      "direttaId": null,
+      "calendarHome": "Worthing",
+      "calendarAway": "Aldershot Town",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": true,
+        "validated": false,
+        "model": "Poisson sperimentale con medie gol corrette per piccolo campione",
+        "expectedGoals": {
+          "home": 1.54,
+          "away": 1.42
+        },
+        "teamGoalCombos": [
+          {
+            "homeOver": "0.5",
+            "awayOver": "0.5",
+            "score": 60,
+            "homeMin": 1,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "0.5",
+            "score": 35,
+            "homeMin": 2,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "1.5",
+            "score": 33,
+            "homeMin": 1,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "1.5",
+            "score": 19,
+            "homeMin": 2,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "0.5",
+            "score": 15,
+            "homeMin": 3,
+            "awayMin": 1
+          },
+          {
+            "homeOver": "0.5",
+            "awayOver": "2.5",
+            "score": 14,
+            "homeMin": 1,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "1.5",
+            "awayOver": "2.5",
+            "score": 8,
+            "homeMin": 2,
+            "awayMin": 3
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "1.5",
+            "score": 8,
+            "homeMin": 3,
+            "awayMin": 2
+          },
+          {
+            "homeOver": "2.5",
+            "awayOver": "2.5",
+            "score": 3,
+            "homeMin": 3,
+            "awayMin": 3
+          }
+        ],
+        "estimates": {
+          "one": 40,
+          "draw": 24,
+          "two": 35,
+          "doubleChance1X": 65,
+          "doubleChanceX2": 60,
+          "doubleChance12": 76,
+          "over15": 80,
+          "under15": 20,
+          "over25": 57,
+          "under25": 43,
+          "btts": 60,
+          "noBtts": 40,
+          "over35": 34,
+          "under35": 66,
+          "bttsOver25": 48,
+          "homeScore": 79,
+          "homeNoScore": 21,
+          "awayScore": 76,
+          "awayNoScore": 24,
+          "homeOver15": 46,
+          "awayOver15": 42
+        },
+        "samples": {
+          "home": 10,
+          "away": 10
+        },
+        "warning": "STIMA NON VALIDATA. Non tiene conto della forza degli avversari, indisponibili o xG. Non usare come probabilità affidabile o consiglio di scommessa."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 70,
+          "hits": 14,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 30,
+          "hits": 6,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 75,
+          "hits": 15,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.8
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 25,
+          "hits": 5,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.3,
+            0.2
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 45,
+          "hits": 9,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.4
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 55,
+          "hits": 11,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.5,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 90,
+          "hits": 18,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.9,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 10,
+          "hits": 2,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.1,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 85,
+          "hits": 17,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.8,
+            0.9
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 15,
+          "hits": 3,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.2,
+            0.1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 50,
+          "hits": 10,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.7,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 35,
+          "hits": 7,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.4,
+            0.3
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 60,
+          "hits": 12,
+          "sample": 20,
+          "venueSamples": {
+            "home": 10,
+            "away": 10
+          },
+          "teamRates": [
+            0.6,
+            0.6
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    },
+    {
+      "fixtureId": "open_AUS_1_a-league_2026-12-29_melbourne_victory_wellington_phoenix_fc",
+      "kickoffAt": "2026-12-29T08:00:00Z",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix FC",
+      "league": "A-Leagues",
+      "country": "Australia",
+      "direttaId": null,
+      "calendarHome": "Melbourne Victory",
+      "calendarAway": "Wellington Phoenix FC",
+      "source": "Open Matchday · risultati stagione corrente",
+      "dataUpdatedAt": "2026-10-20T03:10:46Z",
+      "dataStale": true,
+      "experimentalEstimate": {
+        "available": false,
+        "reason": "Servono almeno 6 risultati per squadra."
+      },
+      "markets": {
+        "one": {
+          "label": "1 · vittoria casa",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "draw": {
+          "label": "X · pareggio",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "two": {
+          "label": "2 · vittoria trasferta",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance1X": {
+          "label": "1X · doppia chance",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChanceX2": {
+          "label": "X2 · doppia chance",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "doubleChance12": {
+          "label": "12 · escluso pareggio",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over15": {
+          "label": "Over 1.5 FT",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under15": {
+          "label": "Under 1.5 FT",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over25": {
+          "label": "Over 2.5 FT",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under25": {
+          "label": "Under 2.5 FT",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "btts": {
+          "label": "GG",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "noBtts": {
+          "label": "NoGoal",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "over35": {
+          "label": "Over 3.5 FT",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "under35": {
+          "label": "Under 3.5 FT",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeScore": {
+          "label": "Segna casa · Sì",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeNoScore": {
+          "label": "Segna casa · No",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayScore": {
+          "label": "Segna ospite · Sì",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayNoScore": {
+          "label": "Segna ospite · No",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "homeOver15": {
+          "label": "Casa Over 1.5 gol",
+          "score": 0,
+          "hits": 0,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            0,
+            0
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "awayOver15": {
+          "label": "Ospite Over 1.5 gol",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        },
+        "bttsOver25": {
+          "label": "GG + Over 2.5 FT",
+          "score": 100,
+          "hits": 2,
+          "sample": 2,
+          "venueSamples": {
+            "home": 1,
+            "away": 1
+          },
+          "teamRates": [
+            1,
+            1
+          ],
+          "partial": false,
+          "method": "Media dei riscontri nelle ultime gare di ciascuna squadra · stagione corrente"
+        }
+      },
+      "direttaStatMarkets": null,
+      "selection": {
+        "qualified": false,
+        "primary": null,
+        "candidates": [],
+        "reason": "Dati non aggiornati nelle ultime 72 ore: selezione sospesa."
+      },
+      "prices": null
+    }
+  ],
+  "note": "Previsioni registrate prima del calcio d’inizio. Non sono puntate né risultati ricostruiti."
+}
