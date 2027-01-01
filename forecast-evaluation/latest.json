@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-28T09:56:44.733Z",
+  "evaluatedAt": "2027-01-01T19:59:30.579Z",
   "lastCapturedAt": "2026-12-28T09:56:44.336Z",
   "validated": false,
   "productionBettingApproved": false,
   "recorded": 1883,
   "estimated": 346,
   "evaluatedForecasts": 326,
-  "settled": 1128,
+  "settled": 1133,
   "pending": [
     {
       "key": "[\"diretta_OWiqsR8j\",\"8ddf77b4a37179ddea2d22edd469c9c04acba89d\"]",
@@ -3735,21 +3735,6 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_5_national-league_2026-12-28_afc_fylde_gateshead\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_fylde_gateshead",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-28_afc_hornchurch_boreham_wood\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_hornchurch_boreham_wood",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-28_altrincham_barrow\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-28_altrincham_barrow",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_5_national-league_2026-12-28_carlisle_united_hartlepool_united\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_5_national-league_2026-12-28_carlisle_united_hartlepool_united",
       "reason": "Identificativo calendario assente"
@@ -3765,18 +3750,8 @@
       "reason": "Identificativo calendario assente"
     },
     {
-      "key": "[\"open_ENG_5_national-league_2026-12-28_tamworth_kidderminster_harriers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-28_tamworth_kidderminster_harriers",
-      "reason": "Identificativo calendario assente"
-    },
-    {
       "key": "[\"open_ENG_5_national-league_2026-12-28_woking_yeovil_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
       "fixtureId": "open_ENG_5_national-league_2026-12-28_woking_yeovil_town",
-      "reason": "Identificativo calendario assente"
-    },
-    {
-      "key": "[\"open_ENG_5_national-league_2026-12-28_worthing_aldershot_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
-      "fixtureId": "open_ENG_5_national-league_2026-12-28_worthing_aldershot_town",
       "reason": "Identificativo calendario assente"
     },
     {
@@ -38993,6 +38968,86 @@
       "kickoffAt": "2026-12-20T14:00:00Z",
       "score": {
         "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-28_afc_fylde_gateshead\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_fylde_gateshead",
+      "resultId": "lMFpBrS9",
+      "matchMethod": "unique-team-kickoff",
+      "home": "AFC Fylde",
+      "away": "Gateshead",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-28T09:56:44.336Z",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-28_afc_hornchurch_boreham_wood\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_afc_hornchurch_boreham_wood",
+      "resultId": "rPKc5Del",
+      "matchMethod": "unique-team-kickoff",
+      "home": "AFC Hornchurch",
+      "away": "Boreham Wood",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-28T09:56:44.336Z",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-28_altrincham_barrow\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_altrincham_barrow",
+      "resultId": "hhsIhzCr",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Altrincham",
+      "away": "Barrow",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-28T09:56:44.336Z",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-28_tamworth_kidderminster_harriers\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_tamworth_kidderminster_harriers",
+      "resultId": "O2MD1VfD",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Tamworth",
+      "away": "Kidderminster Harriers",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-28T09:56:44.336Z",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "score": {
+        "home": 2,
+        "away": 6
+      },
+      "markets": {}
+    },
+    {
+      "key": "[\"open_ENG_5_national-league_2026-12-28_worthing_aldershot_town\",\"88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806\"]",
+      "fixtureId": "open_ENG_5_national-league_2026-12-28_worthing_aldershot_town",
+      "resultId": "vmIxIjuf",
+      "matchMethod": "unique-team-kickoff",
+      "home": "Worthing",
+      "away": "Aldershot Town",
+      "modelRevision": "88207e21f9764826bda894f1987fdd6d3ea4538a4de440263ddbf4ad3e84b806",
+      "capturedAt": "2026-12-28T09:56:44.336Z",
+      "kickoffAt": "2026-12-28T15:00:00Z",
+      "score": {
+        "home": 3,
         "away": 1
       },
       "markets": {}
